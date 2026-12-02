@@ -22,7 +22,7 @@ window.APPS = [
   { id: 'masallar', status: 'play', kind: 'stories', page: 'apps/masallar.html',
     name: '412 Sesli Masal İnternetsiz', play: 'com.eclecticartlines.turkmasallari' },
   { id: 'cozyclean', status: 'play', kind: 'casual', page: 'apps/cozy-clean.html',
-    name: 'Cozy Clean Reveal', play: 'com.tanyadoncova.cleanreveal' },
+    name: 'Cozy Clean ASMR Cleaning Game', play: 'com.tanyadoncova.cleanreveal' },
   { id: 'coloring', status: 'play', kind: 'coloring', page: 'apps/smart-coloring.html',
     name: 'Smart Coloring Book: Postcards', play: 'com.tanyadoncova.eclecticartlines.coloring' },
   { id: 'puzzle', status: 'play', kind: 'puzzle', page: 'apps/art-jigsaw.html',
