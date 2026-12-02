@@ -2,7 +2,7 @@ window.LANG = window.LANG || {};
 window.LANG.ko = {
   ui: {
     kicker: '게임과 앱',
-    title: '처음부터 끝까지 직접 만든 열다섯 가지',
+    title: '처음부터 끝까지 직접 만든 열세 가지',
     lede: '안드로이드를 위한 조용한 게임과 쓸모 있는 작은 앱입니다. 가입도, 잡동사니도 없이 열어서 바로 즐기세요.',
     more: '더 보기',
     play: 'Google Play',

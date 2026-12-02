@@ -2,7 +2,7 @@ window.LANG = window.LANG || {};
 window.LANG.it = {
   ui: {
     kicker: 'Giochi e app',
-    title: 'Quindici cose, costruite da zero',
+    title: 'Tredici cose, costruite da zero',
     lede: 'Giochi tranquilli e piccole app utili per Android. Senza registrazioni, senza fronzoli: apra e giochi.',
     more: 'Scopri di più',
     play: 'Google Play',

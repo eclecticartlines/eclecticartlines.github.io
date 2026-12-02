@@ -2,7 +2,7 @@ window.LANG = window.LANG || {};
 window.LANG.tr = {
   ui: {
     kicker: 'Oyunlar ve uygulamalar',
-    title: 'Baştan sona yapılmış on beş şey',
+    title: 'Baştan sona yapılmış on üç şey',
     lede: 'Android için sakin oyunlar ve işe yarayan küçük uygulamalar. Kayıt yok, karmaşa yok: açın ve oynayın.',
     more: 'Daha fazla',
     play: 'Google Play',

@@ -2,7 +2,7 @@ window.LANG = window.LANG || {};
 window.LANG.fr = {
   ui: {
     kicker: 'Jeux et applications',
-    title: 'Quinze choses, construites de bout en bout',
+    title: 'Treize choses, construites de bout en bout',
     lede: 'Des jeux tranquilles et de petites applications utiles pour Android. Sans inscription, sans superflu : ouvrez et jouez.',
     more: 'En savoir plus',
     play: 'Google Play',

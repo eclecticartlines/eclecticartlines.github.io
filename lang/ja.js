@@ -2,7 +2,7 @@ window.LANG = window.LANG || {};
 window.LANG.ja = {
   ui: {
     kicker: 'ゲームとアプリ',
-    title: '最初から最後まで自分で作った15の作品',
+    title: '最初から最後まで自分で作った13の作品',
     lede: 'Android のための、静かなゲームと役に立つ小さなアプリ。登録も雑多なものもなく、開いてすぐ遊べます。',
     more: 'もっと見る',
     play: 'Google Play',

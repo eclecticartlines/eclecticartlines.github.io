@@ -2,7 +2,7 @@ window.LANG = window.LANG || {};
 window.LANG.en = {
   ui: {
     kicker: 'Games & apps',
-    title: 'Fifteen things, built end to end',
+    title: 'Thirteen things, built end to end',
     lede: 'Quiet games and useful little apps for Android. No sign-ups, no clutter: open and play.',
     more: 'More',
     play: 'Google Play',

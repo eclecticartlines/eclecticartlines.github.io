@@ -2,7 +2,7 @@ window.LANG = window.LANG || {};
 window.LANG.es = {
   ui: {
     kicker: 'Juegos y aplicaciones',
-    title: 'Quince cosas, hechas de principio a fin',
+    title: 'Trece cosas, hechas de principio a fin',
     lede: 'Juegos tranquilos y pequeñas aplicaciones útiles para Android. Sin registros, sin adornos: abra y juegue.',
     more: 'Más',
     play: 'Google Play',
