@@ -49,14 +49,15 @@ window.LANG.it = {
     "fact1": "Giochi con Unity, app con Flutter",
     "fact2": "App e schede degli store in 24 lingue, scritte a mano",
     "fact3": "Nessun account e nessuna registrazione nelle mie app",
-    "fact4": "Ogni app rimanda alle altre: se una le piace, provi la successiva",
     "supportBtn": "Assistenza e FAQ",
     "writeBtn": "Mi scriva",
     "footTag": "Le idee costano poco. Pubblicare è tutto.",
     "help": "Aiuto",
     "support": "Assistenza",
     "elsewhere": "Altrove",
-    "footNote": "Ogni app rimanda dalla sua pagina alla propria informativa sulla privacy."
+    "footNote": "Ogni app rimanda dalla sua pagina alla propria informativa sulla privacy.",
+    "privacy": "Informativa sulla privacy",
+    "allApps": "← Tutte le app"
   },
   "apps": {
     "levelruler": "Una livella a bolla, un righello a grandezza reale e un goniometro che sembrano e si sentono come veri strumenti: legno, pelle, ottone e vetro. La fotocamera controlla se un quadro alla parete è dritto.",

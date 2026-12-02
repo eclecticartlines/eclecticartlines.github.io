@@ -7,13 +7,14 @@
   <meta name="description" content="Open a book in one language and read it in another. Translation and narration both run on the phone itself, with nothing sent anywhere." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <link rel="stylesheet" href="../style.css" />
+  <script src="../page.js" defer></script>
 </head>
-<body>
+<body data-app="transvoice">
 
   <header class="topbar">
     <div class="wrap">
       <a class="mark" href="../index.html">Eclectic Art Lines</a>
-      <a href="../index.html">← All apps</a>
+      <a href="../index.html" data-i18n="allApps">← All apps</a>
     </div>
   </header>
 
@@ -24,9 +25,10 @@
             <span class="app-meta">Reader · On Google Play</span>
           </div>
       <h2>Book Translator &amp; Read Aloud</h2>
-      <p class="lede">Open a book in one language and read it in another. Translation and narration both run on the phone itself, with nothing sent anywhere.</p>
+      <p class="lede" data-lede>Open a book in one language and read it in another. Translation and narration both run on the phone itself, with nothing sent anywhere.</p>
 
-      <ul class="feats">
+      <div id="desc" class="desc"></div>
+      <ul class="feats static">
         <li>PDF, EPUB, FB2 and TXT</li>
         <li>Translation models downloaded once, then it works offline</li>
         <li>Follow one language while listening to the other</li>
@@ -35,8 +37,8 @@
       </ul>
 
       <div class="row">
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.eclecticartlines.transvoice">Google Play</a>
-        <a class="btn ghost" href="../privacy/transvoice.html">Privacy policy</a>
+        <a class="btn" data-i18n="play" href="https://play.google.com/store/apps/details?id=com.eclecticartlines.transvoice">Google Play</a>
+        <a class="btn ghost" href="../privacy/transvoice.html" data-i18n="privacy">Privacy policy</a>
       </div>
     </div>
   </section>

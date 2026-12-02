@@ -49,14 +49,15 @@ window.LANG.es = {
     "fact1": "Juegos con Unity, aplicaciones con Flutter",
     "fact2": "Aplicaciones y fichas de tienda en 24 idiomas, escritas a mano",
     "fact3": "Sin cuentas ni registros en ninguna de mis aplicaciones",
-    "fact4": "Cada aplicación enlaza a las demás: si le gusta una, pruebe la siguiente",
     "supportBtn": "Soporte y preguntas frecuentes",
     "writeBtn": "Escríbame",
     "footTag": "Las ideas son baratas. Publicar lo es todo.",
     "help": "Ayuda",
     "support": "Soporte",
     "elsewhere": "En otros sitios",
-    "footNote": "Cada aplicación enlaza desde su página a su propia política de privacidad."
+    "footNote": "Cada aplicación enlaza desde su página a su propia política de privacidad.",
+    "privacy": "Política de privacidad",
+    "allApps": "← Todas las aplicaciones"
   },
   "apps": {
     "levelruler": "Un nivel de burbuja, una regla a tamaño real y un transportador que se ven y se sienten como herramientas de verdad: madera, cuero, latón y cristal. La cámara comprueba si un cuadro de la pared está recto.",

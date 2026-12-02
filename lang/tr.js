@@ -49,14 +49,15 @@ window.LANG.tr = {
     "fact1": "Oyunlar Unity ile, uygulamalar Flutter ile",
     "fact2": "Uygulamalar ve mağaza sayfaları 24 dilde, elle yazılmış",
     "fact3": "Uygulamalarımın hiçbirinde hesap veya kayıt yok",
-    "fact4": "Her uygulama diğerlerine bağlanır: biri hoşunuza giderse sıradakini deneyin",
     "supportBtn": "Destek ve SSS",
     "writeBtn": "Bana yazın",
     "footTag": "Fikirler ucuz. Önemli olan yayınlamak.",
     "help": "Yardım",
     "support": "Destek",
     "elsewhere": "Başka yerlerde",
-    "footNote": "Her uygulama kendi sayfasından kendi gizlilik politikasına bağlantı verir."
+    "footNote": "Her uygulama kendi sayfasından kendi gizlilik politikasına bağlantı verir.",
+    "privacy": "Gizlilik politikası",
+    "allApps": "← Tüm uygulamalar"
   },
   "apps": {
     "levelruler": "Gerçek birer alet gibi görünen ve hissettiren bir su terazisi, gerçek ölçekli cetvel ve açıölçer: ahşap, deri, pirinç ve cam. Kamera, duvardaki tablonun düz asılıp asılmadığını kontrol eder.",

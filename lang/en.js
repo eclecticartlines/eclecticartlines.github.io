@@ -49,14 +49,15 @@ window.LANG.en = {
     "fact1": "Games built with Unity, apps with Flutter",
     "fact2": "Apps and store listings in 24 languages, written by hand",
     "fact3": "No accounts or sign-ups in any of my apps",
-    "fact4": "Each app links to the others: if you like one, try the next",
     "supportBtn": "Support & FAQ",
     "writeBtn": "Write to me",
     "footTag": "Ideas are cheap. Shipping is everything.",
     "help": "Help",
     "support": "Support",
     "elsewhere": "Elsewhere",
-    "footNote": "Each app links to its own privacy policy from its page."
+    "footNote": "Each app links to its own privacy policy from its page.",
+    "privacy": "Privacy policy",
+    "allApps": "← All apps"
   },
   "apps": {
     "levelruler": "A spirit level, a true-size ruler and a protractor that look and feel like real tools: wood, leather, brass and glass. The camera checks whether a picture on the wall hangs straight.",

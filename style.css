@@ -398,3 +398,9 @@ details p:last-child { margin-bottom: 0; }
 .cards > * { min-width: 0; }
 .card-banner { max-width: 100%; }
 .lang-bar { flex-wrap: wrap; }
+
+/* ---- Store description on an app page ---------------------------------- */
+.desc { max-width: 44rem; margin-top: var(--u); }
+.desc p { margin: 0 0 1rem; line-height: 1.6; }
+.desc h3 { margin: 1.8rem 0 .6rem; font-size: 1.05rem; letter-spacing: .04em; color: var(--blue); }
+.desc .feats { margin: 0 0 1rem; }

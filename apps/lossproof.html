@@ -7,13 +7,14 @@
   <meta name="description" content="A room-by-room record of what you own - photos, receipts, serial numbers and what each thing would cost to replace - so that a claim starts from evidence instead of memory." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <link rel="stylesheet" href="../style.css" />
+  <script src="../page.js" defer></script>
 </head>
-<body>
+<body data-app="lossproof">
 
   <header class="topbar">
     <div class="wrap">
       <a class="mark" href="../index.html">Eclectic Art Lines</a>
-      <a href="../index.html">← All apps</a>
+      <a href="../index.html" data-i18n="allApps">← All apps</a>
     </div>
   </header>
 
@@ -24,10 +25,11 @@
             <span class="app-meta">Utility · In testing</span>
           </div>
       <h2>LossProof</h2>
-      <p class="lede">A room-by-room record of what you own — photos, receipts, serial numbers and what each thing would cost to replace — so that a claim starts from evidence instead of memory.</p>
+      <p class="lede" data-lede>A room-by-room record of what you own — photos, receipts, serial numbers and what each thing would cost to replace — so that a claim starts from evidence instead of memory.</p>
       <p class="series">Part of <b>Proof-Apps</b> — a series of apps whose job is to hold up as evidence.</p>
 
-      <ul class="feats">
+      <div id="desc" class="desc"></div>
+      <ul class="feats static">
         <li>Items with their photos, receipts, serial numbers, rooms, categories and prices</li>
         <li>Your insurance policy, and the incidents attached to it</li>
         <li>Reminders when a warranty runs out or a policy comes up for renewal</li>
@@ -40,7 +42,7 @@
       </ul>
 
       <div class="row">
-        <a class="btn ghost" href="../privacy/lossproof.html">Privacy policy</a>
+        <a class="btn ghost" href="../privacy/lossproof.html" data-i18n="privacy">Privacy policy</a>
       </div>
     </div>
   </section>

@@ -7,13 +7,14 @@
   <meta name="description" content="Proof about the home itself — its condition, what was repaired and when, kept with photos and dates." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <link rel="stylesheet" href="../style.css" />
+  <script src="../page.js" defer></script>
 </head>
-<body>
+<body data-app="houseproof">
 
   <header class="topbar">
     <div class="wrap">
       <a class="mark" href="../index.html">Eclectic Art Lines</a>
-      <a href="../index.html">← All apps</a>
+      <a href="../index.html" data-i18n="allApps">← All apps</a>
     </div>
   </header>
 
@@ -24,10 +25,11 @@
             <span class="app-meta">Utility · On Google Play</span>
           </div>
       <h2>HouseProof</h2>
-      <p class="lede">Proof about the home itself — its condition, what was repaired and when, kept with photos and dates.</p>
+      <p class="lede" data-lede>Proof about the home itself — its condition, what was repaired and when, kept with photos and dates.</p>
       <p class="series">Part of <b>Proof-Apps</b> — a series of apps whose job is to hold up as evidence.</p>
 
-      <ul class="feats">
+      <div id="desc" class="desc"></div>
+      <ul class="feats static">
         <li>A record of the dwelling and the work done in it: by whom, for how much, when, with photos before and after</li>
         <li>Built for owners, not for deposit disputes</li>
         <li>Everything stays on the phone — no account, no cloud, no internet permission at all</li>
@@ -35,8 +37,8 @@
       </ul>
 
       <div class="row">
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.eclecticartlines.houseproof">Google Play</a>
-        <a class="btn ghost" href="../privacy/houseproof.html">Privacy policy</a>
+        <a class="btn" data-i18n="play" href="https://play.google.com/store/apps/details?id=com.eclecticartlines.houseproof">Google Play</a>
+        <a class="btn ghost" href="../privacy/houseproof.html" data-i18n="privacy">Privacy policy</a>
       </div>
     </div>
   </section>

@@ -49,14 +49,15 @@ window.LANG.fr = {
     "fact1": "Des jeux avec Unity, des applications avec Flutter",
     "fact2": "Applications et fiches de store en 24 langues, écrites à la main",
     "fact3": "Aucun compte ni inscription dans mes applications",
-    "fact4": "Chaque application renvoie aux autres : si l’une vous plaît, essayez la suivante",
     "supportBtn": "Support et FAQ",
     "writeBtn": "Écrivez-moi",
     "footTag": "Les idées sont bon marché. Publier, c’est tout.",
     "help": "Aide",
     "support": "Support",
     "elsewhere": "Ailleurs",
-    "footNote": "Chaque application renvoie depuis sa page à sa propre politique de confidentialité."
+    "footNote": "Chaque application renvoie depuis sa page à sa propre politique de confidentialité.",
+    "privacy": "Politique de confidentialité",
+    "allApps": "← Toutes les applications"
   },
   "apps": {
     "levelruler": "Un niveau à bulle, une règle à taille réelle et un rapporteur qui ont l’aspect et le toucher de vrais outils : bois, cuir, laiton et verre. L’appareil photo vérifie si un tableau au mur est bien droit.",

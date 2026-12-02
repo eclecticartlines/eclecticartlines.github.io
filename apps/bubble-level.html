@@ -7,13 +7,14 @@
   <meta name="description" content="A spirit level, a true-size ruler and a protractor that look and feel like real tools: wood, leather, brass and glass. A camera checks whether a picture on the wall hangs straight." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <link rel="stylesheet" href="../style.css" />
+  <script src="../page.js" defer></script>
 </head>
-<body>
+<body data-app="levelruler">
 
   <header class="topbar">
     <div class="wrap">
       <a class="mark" href="../index.html">Eclectic Art Lines</a>
-      <a href="../index.html">← All apps</a>
+      <a href="../index.html" data-i18n="allApps">← All apps</a>
     </div>
   </header>
 
@@ -24,9 +25,10 @@
             <span class="app-meta">Tools · In testing</span>
           </div>
       <h2>Bubble Level Ruler Protractor</h2>
-      <p class="lede">A spirit level, a true-size ruler and a protractor that look and feel like real tools: wood, leather, brass and glass. A camera checks whether a picture on the wall hangs straight.</p>
+      <p class="lede" data-lede>A spirit level, a true-size ruler and a protractor that look and feel like real tools: wood, leather, brass and glass. A camera checks whether a picture on the wall hangs straight.</p>
 
-      <ul class="feats">
+      <div id="desc" class="desc"></div>
+      <ul class="feats static">
         <li>Spirit level on the edge and flat, to 0.05°, with the slope in % and mm/m</li>
         <li>Calibration without a level table: measure, turn half a turn, done</li>
         <li>A ruler in true size, in centimetres and inches</li>
@@ -37,7 +39,7 @@
       </ul>
 
       <div class="row">
-        <a class="btn ghost" href="../privacy/levelruler.html">Privacy policy</a>
+        <a class="btn ghost" href="../privacy/levelruler.html" data-i18n="privacy">Privacy policy</a>
       </div>
     </div>
   </section>

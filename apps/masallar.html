@@ -7,13 +7,14 @@
   <meta name="description" content="412 fairy tales and 55 hours of narration in fifteen collections — Keloğlan and Nasreddin Hoca, the Turkic world and the Silk Road, Grimm, Andersen, Aesop." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <link rel="stylesheet" href="../style.css" />
+  <script src="../page.js" defer></script>
 </head>
-<body>
+<body data-app="masallar">
 
   <header class="topbar">
     <div class="wrap">
       <a class="mark" href="../index.html">Eclectic Art Lines</a>
-      <a href="../index.html">← All apps</a>
+      <a href="../index.html" data-i18n="allApps">← All apps</a>
     </div>
   </header>
 
@@ -24,9 +25,10 @@
             <span class="app-meta">Stories · On Google Play</span>
           </div>
       <h2>412 Sesli Masal İnternetsiz</h2>
-      <p class="lede">412 fairy tales and 55 hours of narration in fifteen collections — Keloğlan and Nasreddin Hoca, the Turkic world and the Silk Road, Grimm, Andersen, Aesop.</p>
+      <p class="lede" data-lede>412 fairy tales and 55 hours of narration in fifteen collections — Keloğlan and Nasreddin Hoca, the Turkic world and the Silk Road, Grimm, Andersen, Aesop.</p>
 
-      <ul class="feats">
+      <div id="desc" class="desc"></div>
+      <ul class="feats static">
         <li>Every text rewritten so that nobody dies and the ending leaves hope</li>
         <li>Sleep timer counts stories, not minutes — “two more, then sleep”</li>
         <li>Choose by length when there isn't much time: under 5 minutes, 5–15, longer</li>
@@ -36,8 +38,8 @@
       </ul>
 
       <div class="row">
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.eclecticartlines.turkmasallari" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 1.8 13.3 12l-9.7 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm10.8 9.1 2.7-2.8L5.2 1.4l9.2 9.5zm0 2.2-9.2 9.5 11.9-6.7-2.7-2.8zm6.9-2.1-3-1.7-3 3.1 3 3.1 3-1.7c.9-.5.9-2.3 0-2.8z"/></svg> Google Play</a>
-        <a class="btn ghost" href="../privacy/masallar.html">Privacy policy</a>
+        <a class="btn" data-i18n="play" href="https://play.google.com/store/apps/details?id=com.eclecticartlines.turkmasallari" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 1.8 13.3 12l-9.7 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm10.8 9.1 2.7-2.8L5.2 1.4l9.2 9.5zm0 2.2-9.2 9.5 11.9-6.7-2.7-2.8zm6.9-2.1-3-1.7-3 3.1 3 3.1 3-1.7c.9-.5.9-2.3 0-2.8z"/></svg> Google Play</a>
+        <a class="btn ghost" href="../privacy/masallar.html" data-i18n="privacy">Privacy policy</a>
       </div>
     </div>
   </section>

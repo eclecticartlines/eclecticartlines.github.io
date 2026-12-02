@@ -7,13 +7,14 @@
   <meta name="description" content="Take the colours of a coat on the street, a sunset or a painting: a palette from any photo, exact codes, harmonies, and a mockup of your app in those colours." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <link rel="stylesheet" href="../style.css" />
+  <script src="../page.js" defer></script>
 </head>
-<body>
+<body data-app="palette">
 
   <header class="topbar">
     <div class="wrap">
       <a class="mark" href="../index.html">Eclectic Art Lines</a>
-      <a href="../index.html">← All apps</a>
+      <a href="../index.html" data-i18n="allApps">← All apps</a>
     </div>
   </header>
 
@@ -24,9 +25,10 @@
             <span class="app-meta">Art &amp; Design · In testing</span>
           </div>
       <h2>Palette: Color from Photo</h2>
-      <p class="lede">Take the colours of a coat on the street, a sunset or a painting: a palette from any photo, exact codes, harmonies, and a mockup of your app in those colours.</p>
+      <p class="lede" data-lede>Take the colours of a coat on the street, a sunset or a painting: a palette from any photo, exact codes, harmonies, and a mockup of your app in those colours.</p>
 
-      <ul class="feats">
+      <div id="desc" class="desc"></div>
+      <ul class="feats static">
         <li>A palette from any photo, or from just the part you crop</li>
         <li>Eyedropper with a magnifier; HEX, RGB, HSL, CMYK and LAB</li>
         <li>UI mockup and a Material 3 theme from your colours</li>
@@ -35,7 +37,7 @@
       </ul>
 
       <div class="row">
-        <a class="btn ghost" href="../privacy/palette.html">Privacy policy</a>
+        <a class="btn ghost" href="../privacy/palette.html" data-i18n="privacy">Privacy policy</a>
       </div>
     </div>
   </section>

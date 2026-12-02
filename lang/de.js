@@ -49,14 +49,15 @@ window.LANG.de = {
     "fact1": "Spiele mit Unity, Apps mit Flutter",
     "fact2": "Apps und Store-Einträge in 24 Sprachen, von Hand geschrieben",
     "fact3": "Keine Konten und keine Anmeldung in meinen Apps",
-    "fact4": "Jede App verlinkt auf die anderen: Wenn Ihnen eine gefällt, probieren Sie die nächste",
     "supportBtn": "Support & FAQ",
     "writeBtn": "Schreiben Sie mir",
     "footTag": "Ideen sind billig. Ausliefern ist alles.",
     "help": "Hilfe",
     "support": "Support",
     "elsewhere": "Anderswo",
-    "footNote": "Jede App verlinkt von ihrer Seite auf ihre eigene Datenschutzerklärung."
+    "footNote": "Jede App verlinkt von ihrer Seite auf ihre eigene Datenschutzerklärung.",
+    "privacy": "Datenschutzerklärung",
+    "allApps": "← Alle Apps"
   },
   "apps": {
     "levelruler": "Eine Wasserwaage, ein Lineal in echter Größe und ein Winkelmesser, die aussehen und sich anfühlen wie echte Werkzeuge: Holz, Leder, Messing und Glas. Die Kamera prüft, ob ein Bild an der Wand gerade hängt.",
