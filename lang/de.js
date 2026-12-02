@@ -1,0 +1,38 @@
+window.LANG = window.LANG || {};
+window.LANG.de = {
+  ui: {
+    kicker: 'Spiele & Apps',
+    title: 'Fünfzehn Dinge, von Grund auf gebaut',
+    lede: 'Ruhige Spiele und nützliche kleine Apps für Android. Keine Anmeldung, kein Schnickschnack: öffnen und spielen.',
+    more: 'Mehr',
+    play: 'Google Play',
+    testing: 'In Testphase',
+    onPlay: 'Bei Google Play',
+    familyKicker: 'Kundenprojekte',
+    familyTitle: 'Für Kunden gemacht',
+    familyLede: 'Apps, die ich gemeinsam mit externen Kunden gebaut habe.',
+    language: 'Sprache',
+    kinds: {
+      tools: 'Werkzeuge', design: 'Kunst & Design', utility: 'Dienstprogramme', reader: 'Lesen', business: 'Business',
+      stories: 'Geschichten', casual: 'Gelegenheitsspiele', coloring: 'Ausmalen', puzzle: 'Puzzlespiele', education: 'Bildung',
+    },
+  },
+  apps: {
+    levelruler: 'Eine Wasserwaage, ein Lineal in echter Größe und ein Winkelmesser, die aussehen und sich anfühlen wie echte Werkzeuge: Holz, Leder, Messing und Glas. Die Kamera prüft, ob ein Bild an der Wand gerade hängt.',
+    palette: 'Nehmen Sie die Farben eines Mantels auf der Straße, eines Sonnenuntergangs oder eines Gemäldes: eine Palette aus jedem Foto, exakte Codes, Harmonien und ein Mockup Ihrer App in diesen Farben.',
+    totalproof: 'Sammeln Sie alles zu einem Thema an einem Ort: Fotos, Screenshots, Sprache, Dokumente, Notizen und wer was gesagt hat. Exportieren Sie es als einen klaren Text für einen KI-Chat oder als PDF.',
+    lossproof: 'Ein Verzeichnis Raum für Raum, was Sie besitzen: Fotos, Belege, Seriennummern und was der Ersatz je Stück kosten würde, damit ein Anspruch auf Beweisen beruht statt auf Erinnerung.',
+    houseproof: 'Nachweise zum Haus selbst: sein Zustand, was wann repariert wurde, mit Fotos und Daten.',
+    transvoice: 'Öffnen Sie ein Buch in einer Sprache und lesen Sie es in einer anderen. Übersetzung und Vorlesen laufen direkt auf dem Telefon, nichts wird irgendwohin geschickt.',
+    reader: 'Fotografieren Sie eine Seite oder öffnen Sie ein PDF und hören Sie zu. Gemacht für schwierige Fälle, die andere Reader ablehnen: gescannte Bücher, Fotokopien, vergriffene Ausgaben.',
+    kuyumcu: 'Ein Warenbuch für Juweliere: die Auslage nach Karat, Verkäufe und Gewinn, der Goldpreis als eine einzige Zahl eingetragen.',
+    altin: 'Ein privates Notizbuch für das Gold, das Sie zu Hause aufbewahren: Gramm, Karat, woher jedes Stück stammt, was es gekostet hat und was es heute bringen würde.',
+    masallar: '412 Märchen und 55 Stunden Erzählung in fünfzehn Sammlungen: Keloğlan und Nasreddin Hoca, die turkische Welt und die Seidenstraße, Grimm, Andersen, Aesop.',
+    cozyclean: 'Jede Ebene verbirgt etwas unter dem Schmutz: einen alten Teppich, eine Kupferpfanne, ein Buntglasfenster. Wischen Sie, und es erscheint Schicht für Schicht.',
+    coloring: '166 handgezeichnete Seiten in 8 Sammlungen. Intelligentes Ausmalen findet die winzigen Details und füllt sie mit einem Tippen, dann wird die fertige Seite zur Postkarte.',
+    puzzle: 'Machen Sie aus jedem Foto aus Ihrer Galerie ein Puzzle oder zerlegen Sie eines von 340+ eigenen Bildern, etwa sechzig davon meine eigenen Gemälde.',
+    spacenote: 'Private Notizen mit Fingerabdruck- und Passwortsperre: Listen und Sprachnotizen.',
+    spacehabit: 'Ein Gewohnheitstracker und Zielplaner: eine 100-Tage-Challenge mit Serien, Erinnerungen, Kalender und Widget.',
+    geometry: '3D-Geometrie aus einem Foto: Schnitte, windschiefe Geraden, der Würfel und die Pyramide.',
+  },
+};

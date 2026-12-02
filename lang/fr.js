@@ -1,0 +1,38 @@
+window.LANG = window.LANG || {};
+window.LANG.fr = {
+  ui: {
+    kicker: 'Jeux et applications',
+    title: 'Quinze choses, construites de bout en bout',
+    lede: 'Des jeux tranquilles et de petites applications utiles pour Android. Sans inscription, sans superflu : ouvrez et jouez.',
+    more: 'En savoir plus',
+    play: 'Google Play',
+    testing: 'En test',
+    onPlay: 'Sur Google Play',
+    familyKicker: 'Projets clients',
+    familyTitle: 'Réalisé pour des clients',
+    familyLede: 'Des applications que j’ai construites avec des clients extérieurs.',
+    language: 'Langue',
+    kinds: {
+      tools: 'Outils', design: 'Art et design', utility: 'Utilitaires', reader: 'Lecture', business: 'Business',
+      stories: 'Histoires', casual: 'Jeux occasionnels', coloring: 'Coloriage', puzzle: 'Puzzles', education: 'Éducation',
+    },
+  },
+  apps: {
+    levelruler: 'Un niveau à bulle, une règle à taille réelle et un rapporteur qui ont l’aspect et le toucher de vrais outils : bois, cuir, laiton et verre. L’appareil photo vérifie si un tableau au mur est bien droit.',
+    palette: 'Prenez les couleurs d’un manteau dans la rue, d’un coucher de soleil ou d’un tableau : une palette à partir de n’importe quelle photo, des codes exacts, des harmonies et une maquette de votre application dans ces couleurs.',
+    totalproof: 'Rassemblez tout sur un même sujet : photos, captures d’écran, voix, documents, notes et qui a dit quoi. Exportez le tout en un texte clair pour une conversation avec une IA, ou en PDF.',
+    lossproof: 'Un inventaire pièce par pièce de ce que vous possédez : photos, reçus, numéros de série et le coût de remplacement de chaque objet, pour qu’une déclaration parte de preuves plutôt que de souvenirs.',
+    houseproof: 'Des preuves sur la maison elle-même : son état, ce qui a été réparé et quand, avec photos et dates.',
+    transvoice: 'Ouvrez un livre dans une langue et lisez-le dans une autre. La traduction et la lecture à voix haute se font sur le téléphone, rien n’est envoyé nulle part.',
+    reader: 'Photographiez une page ou ouvrez un PDF et écoutez. Conçu pour les cas difficiles que d’autres lecteurs refusent : livres scannés, photocopies, éditions épuisées.',
+    kuyumcu: 'Un livre de stock pour les bijoutiers : la vitrine par carat, les ventes et le bénéfice, le prix de l’or saisi en un seul nombre.',
+    altin: 'Un carnet privé pour l’or que vous gardez chez vous : grammes, carat, provenance de chaque pièce, ce qu’elle a coûté et ce qu’elle vaudrait aujourd’hui.',
+    masallar: '412 contes et 55 heures de narration en quinze recueils : Keloğlan et Nasreddin Hoca, le monde turcique et la Route de la soie, Grimm, Andersen, Ésope.',
+    cozyclean: 'Chaque niveau cache quelque chose sous la saleté : un tapis ancien, une casserole en cuivre, un vitrail. Glissez, et regardez-le apparaître couche par couche.',
+    coloring: '166 pages dessinées à la main en 8 recueils. Le coloriage intelligent repère les moindres détails et les remplit d’un simple geste, puis la page terminée devient une carte postale.',
+    puzzle: 'Transformez n’importe quelle photo de votre galerie en puzzle, ou défaites l’une de 340+ images originales, dont une soixantaine sont mes propres peintures.',
+    spacenote: 'Des notes privées protégées par empreinte digitale et mot de passe : listes et notes vocales.',
+    spacehabit: 'Un suivi d’habitudes et un planificateur d’objectifs : un défi de 100 jours avec séries, rappels, calendrier et widget.',
+    geometry: 'Géométrie 3D à partir d’une photo : sections, droites non coplanaires, le cube et la pyramide.',
+  },
+};

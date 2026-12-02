@@ -12,6 +12,9 @@
   <meta name="theme-color" content="#16294F" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="stylesheet" href="style.css" />
+  <script src="apps.js" defer></script>
+  <script src="lang/en.js" defer></script>
+  <script src="cards.js" defer></script>
 </head>
 <body>
 
@@ -22,115 +25,23 @@
     </picture>
   </header>
 
-  <section id="apps">
+  <section id="apps" class="cards-lang">
     <div class="wrap">
-      <p class="kicker">Games &amp; apps</p>
-      <h2>Eleven things, built end to end</h2>
-      <p class="lede">Quiet games and useful little apps for Android. No sign-ups, no&nbsp;clutter — open and play</p>
+      <div class="lang-bar"><label for="lang-pick" data-i18n="language">Language</label> <select id="lang-pick"><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option><option value="tr">Türkçe</option><option value="ru">Русский</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="ar">العربية</option><option value="he">עברית</option></select></div>
+      <p class="kicker" data-i18n="kicker">Games &amp; apps</p>
+      <h2 data-i18n="title">Fifteen things, built end to end</h2>
+      <p class="lede" data-i18n="lede">Quiet games and useful little apps for Android.</p>
+      <div class="cards" id="cards"></div>
+      <noscript><p><a href="https://play.google.com/store/apps/developer?id=Eclectic+Art+Lines">Google Play</a></p></noscript>
+    </div>
+  </section>
 
-      <div class="apps">
-
-        <article class="app">
-          <div class="app-mark">
-            <span class="app-logo"><img src="icons/totalproof.png" alt="" width="34" height="34" /></span>
-            <span class="app-meta">Utility · In development</span>
-          </div>
-          <h3><a href="apps/totalproof.html">TotalProof</a></h3>
-          <p class="app-lede">Collect everything on one topic — photos, screenshots, voice, documents, notes and who said what — and take it out as one clear text for an AI chat, or as a PDF. Collected, not concluded: it keeps your materials and assumptions, it gives no advice.</p>
-          <p class="app-links"><a href="apps/totalproof.html">More →</a></p>
-        </article>
-        <article class="app">
-          <div class="app-mark">
-            <span class="app-logo"><img src="icons/houseproof.png" alt="" width="34" height="34" /></span>
-            <span class="app-meta">Utility · In testing</span>
-          </div>
-          <h3><a href="apps/houseproof.html">HouseProof</a></h3>
-          <p class="app-lede">Proof about the home itself — its condition, what was repaired and when, kept with photos and dates.</p>
-          <p class="app-links"><a href="apps/houseproof.html">More →</a></p>
-        </article>
-        <article class="app">
-          <div class="app-mark">
-            <span class="app-logo"><img src="icons/lossproof.png" alt="" width="34" height="34" /></span>
-            <span class="app-meta">Utility · In testing</span>
-          </div>
-          <h3><a href="apps/lossproof.html">LossProof</a></h3>
-          <p class="app-lede">A room-by-room record of what you own — photos, receipts, serial numbers and what each thing would cost to replace — so that a claim starts from evidence instead of memory.</p>
-          <p class="app-links"><a href="apps/lossproof.html">More →</a></p>
-        </article>
-        <article class="app">
-          <div class="app-mark">
-            <span class="app-logo"><img src="icons/transvoice.png" alt="" width="34" height="34" /></span>
-            <span class="app-meta">Reader · In testing</span>
-          </div>
-          <h3><a href="apps/book-translator.html">Book Translator &amp; Read Aloud</a></h3>
-          <p class="app-lede">Open a book in one language and read it in another. Translation and narration both run on the phone itself, with nothing sent anywhere.</p>
-          <p class="app-links"><a href="apps/book-translator.html">More →</a></p>
-        </article>
-        <article class="app">
-          <div class="app-mark">
-            <span class="app-logo"><img src="icons/kuyumcu.png" alt="" width="34" height="34" /></span>
-            <span class="app-meta">Business · On Google Play</span>
-          </div>
-          <h3><a href="apps/kuyumcu.html">Kuyumcu Altın Stok Defteri</a></h3>
-          <p class="app-lede">A stock book for jewellers: the showcase by karat, sales and profit, with the gold price entered as a single number.</p>
-          <p class="app-links"><a href="apps/kuyumcu.html">More →</a> <a href="https://play.google.com/store/apps/details?id=com.eclecticartlines.kuyumcu" target="_blank" rel="noopener">Google Play</a></p>
-        </article>
-        <article class="app">
-          <div class="app-mark">
-            <span class="app-logo"><img src="icons/altin.png" alt="" width="34" height="34" /></span>
-            <span class="app-meta">Utility · On Google Play</span>
-          </div>
-          <h3><a href="apps/altin-takip-defteri.html">Altın Takip Defteri</a></h3>
-          <p class="app-lede">A private notebook for the gold you keep at home: grams, carat, where each piece came from and what it cost — and what it would fetch today.</p>
-          <p class="app-links"><a href="apps/altin-takip-defteri.html">More →</a> <a href="https://play.google.com/store/apps/details?id=com.eclecticartlines.cekmecem" target="_blank" rel="noopener">Google Play</a></p>
-        </article>
-        <article class="app">
-          <div class="app-mark">
-            <span class="app-logo"><img src="icons/masallar.png" alt="" width="34" height="34" /></span>
-            <span class="app-meta">Stories · On Google Play</span>
-          </div>
-          <h3><a href="apps/masallar.html">412 Sesli Masal İnternetsiz</a></h3>
-          <p class="app-lede">412 fairy tales and 55 hours of narration in fifteen collections — Keloğlan and Nasreddin Hoca, the Turkic world and the Silk Road, Grimm, Andersen, Aesop.</p>
-          <p class="app-links"><a href="apps/masallar.html">More →</a> <a href="https://play.google.com/store/apps/details?id=com.eclecticartlines.turkmasallari" target="_blank" rel="noopener">Google Play</a></p>
-        </article>
-        <article class="app">
-          <div class="app-mark">
-            <span class="app-logo"><img src="icons/reader.png" alt="" width="34" height="34" /></span>
-            <span class="app-meta">Reader · On Google Play</span>
-          </div>
-          <h3><a href="apps/photo-voice.html">Photo Voice: PDF, Image Reader</a></h3>
-          <p class="app-lede">Photograph a page or open a PDF and listen to it. Built for the hard cases other readers refuse: scanned books, photocopies, out-of-print editions.</p>
-          <p class="app-links"><a href="apps/photo-voice.html">More →</a> <a href="https://play.google.com/store/apps/details?id=com.eclecticartlines.reader" target="_blank" rel="noopener">Google Play</a></p>
-        </article>
-        <article class="app">
-          <div class="app-mark">
-            <span class="app-logo"><img src="icons/cozyclean.png" alt="" width="34" height="34" /></span>
-            <span class="app-meta">Casual · On Google Play</span>
-          </div>
-          <h3><a href="apps/cozy-clean.html">Cozy Clean Reveal</a></h3>
-          <p class="app-lede">Every level hides something under the dirt — a vintage carpet, a copper pan, a stained-glass window. Swipe, and watch it appear layer by layer.</p>
-          <p class="app-links"><a href="apps/cozy-clean.html">More →</a> <a href="https://play.google.com/store/apps/details?id=com.tanyadoncova.cleanreveal" target="_blank" rel="noopener">Google Play</a></p>
-        </article>
-        <article class="app">
-          <div class="app-mark">
-            <span class="app-logo"><img src="icons/coloring.png" alt="" width="34" height="34" /></span>
-            <span class="app-meta">Coloring · On Google Play</span>
-          </div>
-          <h3><a href="apps/smart-coloring.html">Smart Coloring Book: Postcards</a></h3>
-          <p class="app-lede">166 hand-drawn pages in 8 collections. Smart coloring finds the tiny details and fills them in one tap — then the finished page becomes a postcard.</p>
-          <p class="app-links"><a href="apps/smart-coloring.html">More →</a> <a href="https://play.google.com/store/apps/details?id=com.tanyadoncova.eclecticartlines.coloring" target="_blank" rel="noopener">Google Play</a></p>
-        </article>
-        <article class="app">
-          <div class="app-mark">
-            <span class="app-logo"><img src="icons/puzzle.png" alt="" width="34" height="34" /></span>
-            <span class="app-meta">Puzzle · On Google Play</span>
-          </div>
-          <h3><a href="apps/art-jigsaw.html">Art Jigsaw: Photo Puzzle Maker</a></h3>
-          <p class="app-lede">Turn any photo from your gallery into a jigsaw puzzle, or take apart one of 340+ original pictures — around sixty of them paintings of mine.</p>
-          <p class="app-links"><a href="apps/art-jigsaw.html">More →</a> <a href="https://play.google.com/store/apps/details?id=com.tanyadoncova.eclecticartlines" target="_blank" rel="noopener">Google Play</a></p>
-        </article>
-
-      </div>
+  <section id="family" class="cards-lang">
+    <div class="wrap">
+      <p class="kicker" data-i18n="familyKicker">Client work</p>
+      <h2 data-i18n="familyTitle">Made for clients</h2>
+      <p class="lede" data-i18n="familyLede">Apps I built together with outside clients.</p>
+      <div class="cards" id="family-cards"></div>
     </div>
   </section>
 
@@ -138,7 +49,7 @@
     <div class="wrap">
       <p class="kicker">How these are built</p>
       <h2>Four rules, and no exceptions to them</h2>
-      <p class="lede">The same four decisions sit under every app in the series. They are what the apps are for</p>
+      <p class="lede">The same four decisions sit under every Proof app. They are what those apps are for</p>
 
       <div class="rules">
         <div class="r">

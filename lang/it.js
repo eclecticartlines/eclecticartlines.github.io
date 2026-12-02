@@ -1,0 +1,38 @@
+window.LANG = window.LANG || {};
+window.LANG.it = {
+  ui: {
+    kicker: 'Giochi e app',
+    title: 'Quindici cose, costruite da zero',
+    lede: 'Giochi tranquilli e piccole app utili per Android. Senza registrazioni, senza fronzoli: apra e giochi.',
+    more: 'Scopri di più',
+    play: 'Google Play',
+    testing: 'In fase di test',
+    onPlay: 'Su Google Play',
+    familyKicker: 'Lavori per clienti',
+    familyTitle: 'Realizzato per clienti',
+    familyLede: 'App che ho costruito insieme a clienti esterni.',
+    language: 'Lingua',
+    kinds: {
+      tools: 'Strumenti', design: 'Arte e design', utility: 'Utilità', reader: 'Lettura', business: 'Business',
+      stories: 'Storie', casual: 'Casuali', coloring: 'Da colorare', puzzle: 'Puzzle', education: 'Istruzione',
+    },
+  },
+  apps: {
+    levelruler: 'Una livella a bolla, un righello a grandezza reale e un goniometro che sembrano e si sentono come veri strumenti: legno, pelle, ottone e vetro. La fotocamera controlla se un quadro alla parete è dritto.',
+    palette: 'Prenda i colori di un cappotto per strada, di un tramonto o di un dipinto: una tavolozza da qualsiasi foto, codici esatti, armonie e un mockup della sua app con quei colori.',
+    totalproof: 'Raccoglie tutto su un argomento: foto, schermate, voce, documenti, note e chi ha detto cosa. Lo esporta come un testo chiaro per una chat con l’IA, o come PDF.',
+    lossproof: 'Un inventario stanza per stanza di ciò che possiede: foto, scontrini, numeri di serie e quanto costerebbe sostituire ogni cosa, così una richiesta parte da prove e non dalla memoria.',
+    houseproof: 'Prove sulla casa stessa: il suo stato, cosa è stato riparato e quando, con foto e date.',
+    transvoice: 'Apra un libro in una lingua e lo legga in un’altra. Traduzione e lettura ad alta voce funzionano sul telefono stesso, senza inviare nulla da nessuna parte.',
+    reader: 'Fotografi una pagina o apra un PDF e ascolti. Pensato per i casi difficili che altri lettori rifiutano: libri scansionati, fotocopie, edizioni fuori catalogo.',
+    kuyumcu: 'Un libro di magazzino per i gioiellieri: la vetrina per carati, le vendite e il guadagno, con il prezzo dell’oro inserito come un solo numero.',
+    altin: 'Un quaderno privato per l’oro che tiene a casa: grammi, carati, da dove viene ogni pezzo, quanto è costato e quanto varrebbe oggi.',
+    masallar: '412 fiabe e 55 ore di narrazione in quindici raccolte: Keloğlan e Nasreddin Hoca, il mondo turco e la Via della Seta, Grimm, Andersen, Esopo.',
+    cozyclean: 'Ogni livello nasconde qualcosa sotto lo sporco: un tappeto d’epoca, una padella di rame, una vetrata. Scorra e guardi apparire strato dopo strato.',
+    coloring: '166 pagine disegnate a mano in 8 raccolte. La colorazione intelligente trova i dettagli più piccoli e li riempie con un tocco; poi la pagina finita diventa una cartolina.',
+    puzzle: 'Trasformi qualsiasi foto della galleria in un puzzle, o smonti una delle 340+ immagini originali, circa sessanta delle quali sono miei dipinti.',
+    spacenote: 'Note private con impronta digitale e password: liste e note vocali.',
+    spacehabit: 'Un tracker delle abitudini e un pianificatore di obiettivi: una sfida di 100 giorni con serie, promemoria, calendario e widget.',
+    geometry: 'Geometria 3D da una foto: sezioni, rette sghembe, il cubo e la piramide.',
+  },
+};

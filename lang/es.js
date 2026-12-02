@@ -1,0 +1,38 @@
+window.LANG = window.LANG || {};
+window.LANG.es = {
+  ui: {
+    kicker: 'Juegos y aplicaciones',
+    title: 'Quince cosas, hechas de principio a fin',
+    lede: 'Juegos tranquilos y pequeñas aplicaciones útiles para Android. Sin registros, sin adornos: abra y juegue.',
+    more: 'Más',
+    play: 'Google Play',
+    testing: 'En pruebas',
+    onPlay: 'En Google Play',
+    familyKicker: 'Proyectos para clientes',
+    familyTitle: 'Hecho para clientes',
+    familyLede: 'Aplicaciones que he creado junto con clientes externos.',
+    language: 'Idioma',
+    kinds: {
+      tools: 'Herramientas', design: 'Arte y diseño', utility: 'Utilidades', reader: 'Lectura', business: 'Negocios',
+      stories: 'Historias', casual: 'Casuales', coloring: 'Colorear', puzzle: 'Puzles', education: 'Educación',
+    },
+  },
+  apps: {
+    levelruler: 'Un nivel de burbuja, una regla a tamaño real y un transportador que se ven y se sienten como herramientas de verdad: madera, cuero, latón y cristal. La cámara comprueba si un cuadro de la pared está recto.',
+    palette: 'Tome los colores de un abrigo en la calle, de una puesta de sol o de un cuadro: una paleta a partir de cualquier foto, códigos exactos, armonías y una maqueta de su aplicación con esos colores.',
+    totalproof: 'Reúna todo sobre un tema: fotos, capturas, voz, documentos, notas y quién dijo qué. Exporte todo como un texto claro para un chat con IA, o como PDF.',
+    lossproof: 'Un inventario habitación por habitación de lo que usted tiene: fotos, recibos, números de serie y cuánto costaría reponer cada cosa, para que una reclamación parta de pruebas y no de la memoria.',
+    houseproof: 'Pruebas sobre la propia vivienda: su estado, qué se reparó y cuándo, con fotos y fechas.',
+    transvoice: 'Abra un libro en un idioma y léalo en otro. La traducción y la narración funcionan en el propio teléfono, sin enviar nada a ningún sitio.',
+    reader: 'Fotografíe una página o abra un PDF y escuche. Pensado para los casos difíciles que otros lectores rechazan: libros escaneados, fotocopias, ediciones descatalogadas.',
+    kuyumcu: 'Un libro de existencias para joyeros: el escaparate por quilates, las ventas y el beneficio, con el precio del oro introducido como un solo número.',
+    altin: 'Un cuaderno privado para el oro que guarda en casa: gramos, quilates, de dónde vino cada pieza, cuánto costó y cuánto valdría hoy.',
+    masallar: '412 cuentos y 55 horas de narración en quince colecciones: Keloğlan y Nasreddin Hoca, el mundo túrquico y la Ruta de la Seda, Grimm, Andersen, Esopo.',
+    cozyclean: 'Cada nivel esconde algo bajo la suciedad: una alfombra antigua, una sartén de cobre, una vidriera. Deslice y véalo aparecer capa a capa.',
+    coloring: '166 páginas dibujadas a mano en 8 colecciones. El coloreado inteligente encuentra los detalles más pequeños y los rellena con un toque; después, la página terminada se convierte en una postal.',
+    puzzle: 'Convierta cualquier foto de su galería en un puzle, o desmonte una de 340+ imágenes originales, unas sesenta de ellas mis propios cuadros.',
+    spacenote: 'Notas privadas con huella digital y contraseña: listas y notas de voz.',
+    spacehabit: 'Un seguimiento de hábitos y planificador de metas: un reto de 100 días con rachas, recordatorios, calendario y widget.',
+    geometry: 'Geometría 3D a partir de una foto: secciones, rectas que se cruzan, el cubo y la pirámide.',
+  },
+};

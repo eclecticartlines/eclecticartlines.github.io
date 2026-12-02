@@ -1,0 +1,38 @@
+window.LANG = window.LANG || {};
+window.LANG.tr = {
+  ui: {
+    kicker: 'Oyunlar ve uygulamalar',
+    title: 'Baştan sona yapılmış on beş şey',
+    lede: 'Android için sakin oyunlar ve işe yarayan küçük uygulamalar. Kayıt yok, karmaşa yok: açın ve oynayın.',
+    more: 'Daha fazla',
+    play: 'Google Play',
+    testing: 'Test aşamasında',
+    onPlay: 'Google Play’de',
+    familyKicker: 'Müşteri işleri',
+    familyTitle: 'Müşteriler için yapıldı',
+    familyLede: 'Dış müşterilerle birlikte geliştirdiğim uygulamalar.',
+    language: 'Dil',
+    kinds: {
+      tools: 'Araçlar', design: 'Sanat ve Tasarım', utility: 'Yardımcı Programlar', reader: 'Okuyucu', business: 'İş',
+      stories: 'Hikayeler', casual: 'Gündelik', coloring: 'Boyama', puzzle: 'Bulmaca', education: 'Eğitim',
+    },
+  },
+  apps: {
+    levelruler: 'Gerçek birer alet gibi görünen ve hissettiren bir su terazisi, gerçek ölçekli cetvel ve açıölçer: ahşap, deri, pirinç ve cam. Kamera, duvardaki tablonun düz asılıp asılmadığını kontrol eder.',
+    palette: 'Sokaktaki bir montun, bir gün batımının ya da bir tablonun renklerini alın: herhangi bir fotoğraftan palet, tam renk kodları, uyumlar ve uygulamanızın o renklerde bir maketi.',
+    totalproof: 'Bir konudaki her şeyi tek yerde toplayın: fotoğraflar, ekran görüntüleri, ses, belgeler, notlar ve kimin ne dediği. Hepsini bir yapay zekâ sohbetine tek bir net metin olarak ya da PDF olarak çıkarın.',
+    lossproof: 'Neye sahip olduğunuzun odalara göre kaydı: fotoğraflar, fişler, seri numaraları ve her eşyanın yeniden kaça mal olacağı; böylece bir hasar talebi hafızadan değil kanıttan başlar.',
+    houseproof: 'Evin kendisine dair kanıtlar: durumu, neyin ne zaman tamir edildiği; fotoğraflar ve tarihlerle birlikte saklanır.',
+    transvoice: 'Bir kitabı bir dilde açın, başka bir dilde okuyun. Çeviri ve seslendirme telefonun kendisinde çalışır, hiçbir yere gönderilmez.',
+    reader: 'Bir sayfayı fotoğraflayın ya da bir PDF açın ve dinleyin. Diğer okuyucuların reddettiği zor durumlar için: taranmış kitaplar, fotokopiler, baskısı tükenmiş kitaplar.',
+    kuyumcu: 'Kuyumcular için bir stok defteri: ayara göre vitrin, satış ve kâr; altın fiyatı tek bir sayı olarak girilir.',
+    altin: 'Evde tuttuğunuz altın için özel bir defter: gram, ayar, her parçanın nereden geldiği, kaça alındığı ve bugün kaç edeceği.',
+    masallar: '15 koleksiyonda 412 masal ve 55 saat seslendirme: Keloğlan ve Nasreddin Hoca, Türk dünyası ve İpek Yolu, Grimm, Andersen, Ezop.',
+    cozyclean: 'Her seviye kirin altında bir şey saklar: eski bir halı, bakır bir tencere, vitraylı bir pencere. Kaydırın, kat kat ortaya çıksın.',
+    coloring: '8 koleksiyonda elle çizilmiş 166 sayfa. Akıllı boyama en küçük ayrıntıları bulur ve tek dokunuşla doldurur; biten sayfa ise kartpostala dönüşür.',
+    puzzle: 'Galerinizdeki herhangi bir fotoğrafı yapboza çevirin ya da 340+ özgün resimden birini çözün; bunların altmış kadarı kendi resimlerim.',
+    spacenote: 'Parmak izi ve şifre kilidiyle özel notlar: listeler ve sesli notlar.',
+    spacehabit: 'Bir alışkanlık takipçisi ve hedef planlayıcısı: seriler, hatırlatıcılar, takvim ve widget ile 100 günlük bir mücadele.',
+    geometry: 'Bir fotoğraftan 3B geometri: kesitler, aykırı doğrular, küp ve piramit.',
+  },
+};

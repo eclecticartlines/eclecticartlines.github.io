@@ -1,0 +1,40 @@
+// The apps on the main page. Texts by language: lang/<code>.js; English is
+// the fallback for any missing text.
+window.APPS = [
+  { id: 'levelruler', status: 'testing', kind: 'tools', page: 'apps/bubble-level.html',
+    name: 'Bubble Level Ruler Protractor' },
+  { id: 'totalproof', status: 'testing', kind: 'utility', page: 'apps/totalproof.html',
+    name: 'TotalProof' },
+  { id: 'palette', status: 'testing', kind: 'design', page: 'apps/palette.html',
+    name: 'Palette: Color from Photo' },
+  { id: 'lossproof', status: 'testing', kind: 'utility', page: 'apps/lossproof.html',
+    name: 'LossProof' },
+  { id: 'houseproof', status: 'play', kind: 'utility', page: 'apps/houseproof.html',
+    name: 'HouseProof', play: 'com.eclecticartlines.houseproof' },
+  { id: 'transvoice', status: 'play', kind: 'reader', page: 'apps/book-translator.html',
+    name: 'Book Translator & Read Aloud', play: 'com.eclecticartlines.transvoice' },
+  { id: 'altin', status: 'play', kind: 'utility', page: 'apps/altin-takip-defteri.html',
+    name: 'Altın Takip Defteri', play: 'com.eclecticartlines.cekmecem' },
+  { id: 'kuyumcu', status: 'play', kind: 'business', page: 'apps/kuyumcu.html',
+    name: 'Kuyumcu Altın Stok Defteri', play: 'com.eclecticartlines.kuyumcu' },
+  { id: 'reader', status: 'play', kind: 'reader', page: 'apps/photo-voice.html',
+    name: 'Photo Voice: PDF, Image Reader', play: 'com.eclecticartlines.reader' },
+  { id: 'masallar', status: 'play', kind: 'stories', page: 'apps/masallar.html',
+    name: '412 Sesli Masal İnternetsiz', play: 'com.eclecticartlines.turkmasallari' },
+  { id: 'cozyclean', status: 'play', kind: 'casual', page: 'apps/cozy-clean.html',
+    name: 'Cozy Clean Reveal', play: 'com.tanyadoncova.cleanreveal' },
+  { id: 'coloring', status: 'play', kind: 'coloring', page: 'apps/smart-coloring.html',
+    name: 'Smart Coloring Book: Postcards', play: 'com.tanyadoncova.eclecticartlines.coloring' },
+  { id: 'puzzle', status: 'play', kind: 'puzzle', page: 'apps/art-jigsaw.html',
+    name: 'Art Jigsaw: Photo Puzzle Maker', play: 'com.tanyadoncova.eclecticartlines' },
+];
+
+// Built for outside clients.
+window.FAMILY = [
+  { id: 'geometry', status: 'play', kind: 'education',
+    name: '3D Geometry: Photo to Model', play: 'com.pandalalka.geometry' },
+  { id: 'spacehabit', status: 'play', kind: 'utility',
+    name: '100 Day Challenge: Space Habit', play: 'com.norkatanya.spacehabit' },
+  { id: 'spacenote', status: 'play', kind: 'utility',
+    name: 'Space Note: Private Notes', play: 'com.norkatanya.spacenote' },
+];

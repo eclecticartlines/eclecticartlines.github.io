@@ -1,0 +1,38 @@
+window.LANG = window.LANG || {};
+window.LANG.en = {
+  ui: {
+    kicker: 'Games & apps',
+    title: 'Fifteen things, built end to end',
+    lede: 'Quiet games and useful little apps for Android. No sign-ups, no clutter: open and play.',
+    more: 'More',
+    play: 'Google Play',
+    testing: 'In testing',
+    onPlay: 'On Google Play',
+    familyKicker: 'Client work',
+    familyTitle: 'Made for clients',
+    familyLede: 'Apps I built together with outside clients.',
+    language: 'Language',
+    kinds: {
+      tools: 'Tools', design: 'Art & Design', utility: 'Utility', reader: 'Reader', business: 'Business',
+      stories: 'Stories', casual: 'Casual', coloring: 'Coloring', puzzle: 'Puzzle', education: 'Education',
+    },
+  },
+  apps: {
+    levelruler: 'A spirit level, a true-size ruler and a protractor that look and feel like real tools: wood, leather, brass and glass. The camera checks whether a picture on the wall hangs straight.',
+    palette: 'Take the colours of a coat on the street, a sunset or a painting: a palette from any photo, exact codes, harmonies, and a mockup of your app in those colours.',
+    totalproof: 'Collect everything on one topic: photos, screenshots, voice, documents, notes and who said what. Take it out as one clear text for an AI chat, or as a PDF.',
+    lossproof: 'A room-by-room record of what you own: photos, receipts, serial numbers and what each thing would cost to replace, so that a claim starts from evidence instead of memory.',
+    houseproof: 'Proof about the home itself: its condition, what was repaired and when, kept with photos and dates.',
+    transvoice: 'Open a book in one language and read it in another. Translation and narration both run on the phone itself, with nothing sent anywhere.',
+    reader: 'Photograph a page or open a PDF and listen to it. Built for the hard cases other readers refuse: scanned books, photocopies, out-of-print editions.',
+    kuyumcu: 'A stock book for jewellers: the showcase by karat, sales and profit, with the gold price entered as a single number.',
+    altin: 'A private notebook for the gold you keep at home: grams, carat, where each piece came from, what it cost and what it would fetch today.',
+    masallar: '412 fairy tales and 55 hours of narration in fifteen collections: Keloğlan and Nasreddin Hoca, the Turkic world and the Silk Road, Grimm, Andersen, Aesop.',
+    cozyclean: 'Every level hides something under the dirt: a vintage carpet, a copper pan, a stained-glass window. Swipe, and watch it appear layer by layer.',
+    coloring: '166 hand-drawn pages in 8 collections. Smart coloring finds the tiny details and fills them in one tap, then the finished page becomes a postcard.',
+    puzzle: 'Turn any photo from your gallery into a jigsaw puzzle, or take apart one of 340+ original pictures, around sixty of them my own paintings.',
+    spacenote: 'Private notes with a fingerprint and password lock: lists and voice notes.',
+    spacehabit: 'A habit tracker and goal planner: a 100-day challenge with streaks, reminders, a calendar and a widget.',
+    geometry: '3D geometry from a photo: cross-sections, skew lines, the cube and the pyramid.',
+  },
+};
