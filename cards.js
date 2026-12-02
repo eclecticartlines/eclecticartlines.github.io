@@ -42,6 +42,10 @@
     document.querySelectorAll('[data-i18n]').forEach(function (n) {
       n.textContent = ui(n.getAttribute('data-i18n'));
     });
+    // Our own texts, with <b> in them.
+    document.querySelectorAll('[data-i18n-html]').forEach(function (n) {
+      n.innerHTML = ui(n.getAttribute('data-i18n-html'));
+    });
     document.querySelectorAll('.cards-lang').forEach(function (box) {
       box.dir = RTL[code] ? 'rtl' : 'ltr';
     });
