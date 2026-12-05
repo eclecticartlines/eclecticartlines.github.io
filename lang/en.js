@@ -65,7 +65,7 @@ window.LANG.en = {
     "totalproof": "Collect everything on one topic: photos, screenshots, voice, documents, notes and who said what. Take it out as one clear text for an AI chat, or as a PDF.",
     "lossproof": "A room-by-room record of what you own: photos, receipts, serial numbers and what each thing would cost to replace, so that a claim starts from evidence instead of memory.",
     "houseproof": "Proof about the home itself: its condition, what was repaired and when, kept with photos and dates.",
-    "transvoice": "Open a book in one language and read it in another. Translation and narration both run on the phone itself, with nothing sent anywhere.",
+    "transvoice": "Translate a book and listen to it as an audiobook in your language. The whole book is translated on your phone, offline, and read aloud sentence by sentence.",
     "reader": "Photograph a page or open a PDF and listen to it. Built for the hard cases other readers refuse: scanned books, photocopies, out-of-print editions.",
     "kuyumcu": "A stock book for jewellers: the showcase by karat, sales and profit, with the gold price entered as a single number.",
     "altin": "A private notebook for the gold you keep at home: grams, carat, where each piece came from, what it cost and what it would fetch today.",

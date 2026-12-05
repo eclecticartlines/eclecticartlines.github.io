@@ -65,7 +65,7 @@ window.LANG.de = {
     "totalproof": "Sammeln Sie alles zu einem Thema an einem Ort: Fotos, Screenshots, Sprache, Dokumente, Notizen und wer was gesagt hat. Exportieren Sie es als einen klaren Text für einen KI-Chat oder als PDF.",
     "lossproof": "Ein Verzeichnis Raum für Raum, was Sie besitzen: Fotos, Belege, Seriennummern und was der Ersatz je Stück kosten würde, damit ein Anspruch auf Beweisen beruht statt auf Erinnerung.",
     "houseproof": "Nachweise zum Haus selbst: sein Zustand, was wann repariert wurde, mit Fotos und Daten.",
-    "transvoice": "Öffnen Sie ein Buch in einer Sprache und lesen Sie es in einer anderen. Übersetzung und Vorlesen laufen direkt auf dem Telefon, nichts wird irgendwohin geschickt.",
+    "transvoice": "Bücher von Englisch auf Deutsch übersetzen und als Hörbuch anhören. Das ganze Buch wird direkt auf dem Handy übersetzt, offline, und Satz für Satz vorgelesen.",
     "reader": "Fotografieren Sie eine Seite oder öffnen Sie ein PDF und hören Sie zu. Gemacht für schwierige Fälle, die andere Reader ablehnen: gescannte Bücher, Fotokopien, vergriffene Ausgaben.",
     "kuyumcu": "Ein Warenbuch für Juweliere: die Auslage nach Karat, Verkäufe und Gewinn, der Goldpreis als eine einzige Zahl eingetragen.",
     "altin": "Ein privates Notizbuch für das Gold, das Sie zu Hause aufbewahren: Gramm, Karat, woher jedes Stück stammt, was es gekostet hat und was es heute bringen würde.",

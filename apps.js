@@ -12,7 +12,7 @@ window.APPS = [
   { id: 'houseproof', status: 'play', kind: 'utility', page: 'apps/houseproof.html',
     name: 'HouseProof', play: 'com.eclecticartlines.houseproof' },
   { id: 'transvoice', status: 'play', kind: 'reader', page: 'apps/book-translator.html',
-    name: 'Book Translator & Read Aloud', play: 'com.eclecticartlines.transvoice' },
+    name: 'Translate Book to Audiobook', play: 'com.eclecticartlines.transvoice' },
   { id: 'altin', status: 'play', kind: 'utility', page: 'apps/altin-takip-defteri.html',
     name: 'Altın Takip Defteri', play: 'com.eclecticartlines.cekmecem' },
   { id: 'kuyumcu', status: 'play', kind: 'business', page: 'apps/kuyumcu.html',

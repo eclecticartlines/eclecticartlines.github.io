@@ -65,7 +65,7 @@ window.LANG.it = {
     "totalproof": "Raccoglie tutto su un argomento: foto, schermate, voce, documenti, note e chi ha detto cosa. Lo esporta come un testo chiaro per una chat con l’IA, o come PDF.",
     "lossproof": "Un inventario stanza per stanza di ciò che possiede: foto, scontrini, numeri di serie e quanto costerebbe sostituire ogni cosa, così una richiesta parte da prove e non dalla memoria.",
     "houseproof": "Prove sulla casa stessa: il suo stato, cosa è stato riparato e quando, con foto e date.",
-    "transvoice": "Apra un libro in una lingua e lo legga in un’altra. Traduzione e lettura ad alta voce funzionano sul telefono stesso, senza inviare nulla da nessuna parte.",
+    "transvoice": "Tradurre un libro da inglese a italiano e ascoltarlo come audiolibro. Tutto il libro viene tradotto sul telefono, offline, e letto ad alta voce frase per frase.",
     "reader": "Fotografi una pagina o apra un PDF e ascolti. Pensato per i casi difficili che altri lettori rifiutano: libri scansionati, fotocopie, edizioni fuori catalogo.",
     "kuyumcu": "Un libro di magazzino per i gioiellieri: la vetrina per carati, le vendite e il guadagno, con il prezzo dell’oro inserito come un solo numero.",
     "altin": "Un quaderno privato per l’oro che tiene a casa: grammi, carati, da dove viene ogni pezzo, quanto è costato e quanto varrebbe oggi.",

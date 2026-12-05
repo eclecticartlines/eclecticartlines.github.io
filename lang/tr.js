@@ -65,7 +65,7 @@ window.LANG.tr = {
     "totalproof": "Bir konudaki her şeyi tek yerde toplayın: fotoğraflar, ekran görüntüleri, ses, belgeler, notlar ve kimin ne dediği. Hepsini bir yapay zekâ sohbetine tek bir net metin olarak ya da PDF olarak çıkarın.",
     "lossproof": "Neye sahip olduğunuzun odalara göre kaydı: fotoğraflar, fişler, seri numaraları ve her eşyanın yeniden kaça mal olacağı; böylece bir hasar talebi hafızadan değil kanıttan başlar.",
     "houseproof": "Evin kendisine dair kanıtlar: durumu, neyin ne zaman tamir edildiği; fotoğraflar ve tarihlerle birlikte saklanır.",
-    "transvoice": "Bir kitabı bir dilde açın, başka bir dilde okuyun. Çeviri ve seslendirme telefonun kendisinde çalışır, hiçbir yere gönderilmez.",
+    "transvoice": "Kitabı İngilizceden Türkçeye çevirin ve sesli kitap gibi dinleyin. Kitabın tamamı telefonda, internetsiz çevrilir ve cümle cümle sesli okunur.",
     "reader": "Bir sayfayı fotoğraflayın ya da bir PDF açın ve dinleyin. Diğer okuyucuların reddettiği zor durumlar için: taranmış kitaplar, fotokopiler, baskısı tükenmiş kitaplar.",
     "kuyumcu": "Kuyumcular için bir stok defteri: ayara göre vitrin, satış ve kâr; altın fiyatı tek bir sayı olarak girilir.",
     "altin": "Evde tuttuğunuz altın için özel bir defter: gram, ayar, her parçanın nereden geldiği, kaça alındığı ve bugün kaç edeceği.",

@@ -39,17 +39,28 @@
       function flush() {
         if (para.length) { box.appendChild(el('p', para.join(' '))); para = []; }
       }
-      lines.forEach(function (l) {
+      lines.forEach(function (l, i) {
         var t = l.trim();
         var bullet = /^[•\-–—*✓✔▸►]\s*/.test(t);
-        var head = t.length < 70 && t === t.toUpperCase() && /\p{Lu}/u.test(t);
-        if (bullet) {
+        // «1. Откройте файл» — шаг: пункт списка, номер остаётся в тексте.
+        var step = /^\d+[.)]\s+/.test(t);
+        // Заголовок: строка ЗАГЛАВНЫМИ или первая короткая строка блока
+        // без точки в конце, если за ней что-то идёт («Что можно делать»).
+        var head = t.length < 70 && (
+          (t === t.toUpperCase() && /\p{Lu}/u.test(t)) ||
+          (i === 0 && lines.length > 1 && !bullet && !step && !/[.!?:;,…]$/.test(t)));
+        if (step) {
+          flush();
+          if (!list) { list = el('ul'); list.className = 'feats'; box.appendChild(list); }
+          list.appendChild(el('li', t));
+        } else if (bullet) {
           flush();
           if (!list) { list = el('ul'); list.className = 'feats'; box.appendChild(list); }
           list.appendChild(el('li', t.replace(/^[•\-–—*✓✔▸►]\s*/, '')));
         } else if (head) {
           flush(); list = null;
-          box.appendChild(el('h3', t.charAt(0) + t.slice(1).toLowerCase()));
+          var caps = t === t.toUpperCase();
+          box.appendChild(el('h3', caps ? t.charAt(0) + t.slice(1).toLowerCase() : t));
         } else {
           list = null;
           para.push(t);
