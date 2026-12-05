@@ -18,7 +18,7 @@ window.APPS = [
   { id: 'kuyumcu', status: 'play', kind: 'business', page: 'apps/kuyumcu.html',
     name: 'Kuyumcu Altın Stok Defteri', play: 'com.eclecticartlines.kuyumcu' },
   { id: 'reader', status: 'play', kind: 'reader', page: 'apps/photo-voice.html',
-    name: 'Photo Voice: PDF, Image Reader', play: 'com.eclecticartlines.reader' },
+    name: 'Scan Book or PDF to Audiobook', play: 'com.eclecticartlines.reader' },
   { id: 'masallar', status: 'play', kind: 'stories', page: 'apps/masallar.html',
     name: '412 Sesli Masal İnternetsiz', play: 'com.eclecticartlines.turkmasallari' },
   { id: 'cozyclean', status: 'play', kind: 'casual', page: 'apps/cozy-clean.html',
