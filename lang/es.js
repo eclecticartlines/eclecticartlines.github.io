@@ -51,6 +51,7 @@ window.LANG.es = {
     "fact3": "Sin cuentas ni registros en ninguna de mis aplicaciones",
     "supportBtn": "Soporte y preguntas frecuentes",
     "writeBtn": "Escríbame",
+    "hireBtn": "Aplicación a medida",
     "footTag": "Las ideas son baratas. Publicar lo es todo.",
     "help": "Ayuda",
     "support": "Soporte",

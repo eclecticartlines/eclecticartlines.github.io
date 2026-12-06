@@ -51,6 +51,7 @@ window.LANG.ja = {
     "fact3": "私のアプリにはアカウントも登録もありません",
     "supportBtn": "サポートとよくある質問",
     "writeBtn": "ご連絡ください",
+    "hireBtn": "アプリ開発のご依頼",
     "footTag": "アイデアは安い。世に出すことがすべて。",
     "help": "ヘルプ",
     "support": "サポート",

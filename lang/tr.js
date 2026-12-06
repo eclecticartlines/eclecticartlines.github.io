@@ -51,6 +51,7 @@ window.LANG.tr = {
     "fact3": "Uygulamalarımın hiçbirinde hesap veya kayıt yok",
     "supportBtn": "Destek ve SSS",
     "writeBtn": "Bana yazın",
+    "hireBtn": "Özel uygulama yaptırın",
     "footTag": "Fikirler ucuz. Önemli olan yayınlamak.",
     "help": "Yardım",
     "support": "Destek",

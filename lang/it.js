@@ -51,6 +51,7 @@ window.LANG.it = {
     "fact3": "Nessun account e nessuna registrazione nelle mie app",
     "supportBtn": "Assistenza e FAQ",
     "writeBtn": "Mi scriva",
+    "hireBtn": "App su misura",
     "footTag": "Le idee costano poco. Pubblicare è tutto.",
     "help": "Aiuto",
     "support": "Assistenza",

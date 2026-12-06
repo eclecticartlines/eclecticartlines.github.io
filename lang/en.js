@@ -51,6 +51,7 @@ window.LANG.en = {
     "fact3": "No accounts or sign-ups in any of my apps",
     "supportBtn": "Support & FAQ",
     "writeBtn": "Write to me",
+    "hireBtn": "Have an app idea?",
     "footTag": "Ideas are cheap. Shipping is everything.",
     "help": "Help",
     "support": "Support",

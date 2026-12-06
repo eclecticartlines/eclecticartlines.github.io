@@ -51,6 +51,7 @@ window.LANG.ko = {
     "fact3": "제 앱 어디에도 계정이나 가입이 없습니다",
     "supportBtn": "지원 및 FAQ",
     "writeBtn": "메일 주세요",
+    "hireBtn": "맞춤 앱 제작",
     "footTag": "아이디어는 싸다. 출시가 전부다.",
     "help": "도움말",
     "support": "지원",
