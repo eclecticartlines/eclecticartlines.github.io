@@ -61,6 +61,7 @@ window.LANG.en = {
     "allApps": "← All apps"
   },
   "apps": {
+    "woodwork": "Design a closet, a cabinet or a whole kitchen in 3D and get every part with its size, a cutting plan for the sheets and a list of what to buy. Then build it step by step.",
     "levelruler": "A spirit level, a true-size ruler and a protractor that look and feel like real tools: wood, leather, brass and glass. The camera checks whether a picture on the wall hangs straight.",
     "palette": "Take the colours of a coat on the street, a sunset or a painting: a palette from any photo, exact codes, harmonies, and a mockup of your app in those colours.",
     "totalproof": "Collect everything on one topic: photos, screenshots, voice, documents, notes and who said what. Take it out as one clear text for an AI chat, or as a PDF.",

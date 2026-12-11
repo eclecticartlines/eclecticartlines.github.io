@@ -61,6 +61,7 @@ window.LANG.it = {
     "allApps": "← Tutte le app"
   },
   "apps": {
+    "woodwork": "Progetta un armadio, un mobile o un’intera cucina in 3D: ogni pezzo con la sua misura, lo schema di taglio dei pannelli e la lista della spesa. Poi montalo passo per passo.",
     "levelruler": "Una livella a bolla, un righello a grandezza reale e un goniometro che sembrano e si sentono come veri strumenti: legno, pelle, ottone e vetro. La fotocamera controlla se un quadro alla parete è dritto.",
     "palette": "Prenda i colori di un cappotto per strada, di un tramonto o di un dipinto: una tavolozza da qualsiasi foto, codici esatti, armonie e un mockup della sua app con quei colori.",
     "totalproof": "Raccoglie tutto su un argomento: foto, schermate, voce, documenti, note e chi ha detto cosa. Lo esporta come un testo chiaro per una chat con l’IA, o come PDF.",

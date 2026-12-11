@@ -61,6 +61,7 @@ window.LANG.de = {
     "allApps": "← Alle Apps"
   },
   "apps": {
+    "woodwork": "Schrank, Kommode oder eine ganze Küche in 3D planen: jedes Teil mit Maß, ein Zuschnittplan für die Platten und eine Einkaufsliste. Dann Schritt für Schritt bauen.",
     "levelruler": "Eine Wasserwaage, ein Lineal in echter Größe und ein Winkelmesser, die aussehen und sich anfühlen wie echte Werkzeuge: Holz, Leder, Messing und Glas. Die Kamera prüft, ob ein Bild an der Wand gerade hängt.",
     "palette": "Nehmen Sie die Farben eines Mantels auf der Straße, eines Sonnenuntergangs oder eines Gemäldes: eine Palette aus jedem Foto, exakte Codes, Harmonien und ein Mockup Ihrer App in diesen Farben.",
     "totalproof": "Sammeln Sie alles zu einem Thema an einem Ort: Fotos, Screenshots, Sprache, Dokumente, Notizen und wer was gesagt hat. Exportieren Sie es als einen klaren Text für einen KI-Chat oder als PDF.",

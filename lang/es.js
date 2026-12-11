@@ -61,6 +61,7 @@ window.LANG.es = {
     "allApps": "← Todas las aplicaciones"
   },
   "apps": {
+    "woodwork": "Diseña un clóset, un mueble o toda una cocina en 3D y obtén cada pieza con su medida, el plan de corte de los tableros y la lista de compras. Luego ármalo paso a paso.",
     "levelruler": "Un nivel de burbuja, una regla a tamaño real y un transportador que se ven y se sienten como herramientas de verdad: madera, cuero, latón y cristal. La cámara comprueba si un cuadro de la pared está recto.",
     "palette": "Tome los colores de un abrigo en la calle, de una puesta de sol o de un cuadro: una paleta a partir de cualquier foto, códigos exactos, armonías y una maqueta de su aplicación con esos colores.",
     "totalproof": "Reúna todo sobre un tema: fotos, capturas, voz, documentos, notas y quién dijo qué. Exporte todo como un texto claro para un chat con IA, o como PDF.",

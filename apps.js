@@ -1,6 +1,8 @@
 // The apps on the main page. Texts by language: lang/<code>.js; English is
 // the fallback for any missing text.
 window.APPS = [
+  { id: 'woodwork', status: 'testing', kind: 'tools', page: 'apps/build-furniture.html',
+    name: 'Build Furniture: Cut List, 3D' },
   { id: 'levelruler', status: 'testing', kind: 'tools', page: 'apps/bubble-level.html',
     name: 'Bubble Level Ruler Protractor' },
   { id: 'totalproof', status: 'testing', kind: 'utility', page: 'apps/totalproof.html',

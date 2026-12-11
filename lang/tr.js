@@ -61,6 +61,7 @@ window.LANG.tr = {
     "allApps": "← Tüm uygulamalar"
   },
   "apps": {
+    "woodwork": "Dolabı, komodini ya da bütün bir mutfağı 3D tasarla: her parça ölçüsüyle, levha kesim planı ve alınacaklar listesi. Sonra adım adım kendin yap.",
     "levelruler": "Gerçek birer alet gibi görünen ve hissettiren bir su terazisi, gerçek ölçekli cetvel ve açıölçer: ahşap, deri, pirinç ve cam. Kamera, duvardaki tablonun düz asılıp asılmadığını kontrol eder.",
     "palette": "Sokaktaki bir montun, bir gün batımının ya da bir tablonun renklerini alın: herhangi bir fotoğraftan palet, tam renk kodları, uyumlar ve uygulamanızın o renklerde bir maketi.",
     "totalproof": "Bir konudaki her şeyi tek yerde toplayın: fotoğraflar, ekran görüntüleri, ses, belgeler, notlar ve kimin ne dediği. Hepsini bir yapay zekâ sohbetine tek bir net metin olarak ya da PDF olarak çıkarın.",

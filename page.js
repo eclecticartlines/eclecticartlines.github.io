@@ -60,7 +60,13 @@
         } else if (head) {
           flush(); list = null;
           var caps = t === t.toUpperCase();
-          box.appendChild(el('h3', caps ? t.charAt(0) + t.slice(1).toLowerCase() : t));
+          // «DESIGN FURNITURE IN 3D» -> «Design furniture in 3D»: a word
+          // with a digit keeps its case.
+          var low = (t.charAt(0) + t.slice(1).toLowerCase()).split(' ').map(function (w, i) {
+            var orig = t.split(' ')[i];
+            return /\d/.test(orig) ? orig : w;
+          }).join(' ');
+          box.appendChild(el('h3', caps ? low : t));
         } else {
           list = null;
           para.push(t);
