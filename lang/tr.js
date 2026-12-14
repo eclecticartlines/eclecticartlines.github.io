@@ -61,6 +61,7 @@ window.LANG.tr = {
     "allApps": "← Tüm uygulamalar"
   },
   "apps": {
+    "shutthebox": "Zar atma, taşları kapatma ve en düşük puanla kalma. Klasik bir zar oyunu: arkadaşlarla online, aynı telefondan iki kişilik ya da Dost, Bilge ve çok kurnaz İlker’e karşı.",
     "woodwork": "Dolabı, komodini ya da bütün bir mutfağı 3D tasarla: her parça ölçüsüyle, levha kesim planı ve alınacaklar listesi. Sonra adım adım kendin yap.",
     "levelruler": "Gerçek birer alet gibi görünen ve hissettiren bir su terazisi, gerçek ölçekli cetvel ve açıölçer: ahşap, deri, pirinç ve cam. Kamera, duvardaki tablonun düz asılıp asılmadığını kontrol eder.",
     "palette": "Sokaktaki bir montun, bir gün batımının ya da bir tablonun renklerini alın: herhangi bir fotoğraftan palet, tam renk kodları, uyumlar ve uygulamanızın o renklerde bir maketi.",

@@ -61,6 +61,7 @@ window.LANG.de = {
     "allApps": "← Alle Apps"
   },
   "apps": {
+    "shutthebox": "Würfeln, Klappen schließen und am Ende die wenigsten Punkte haben. Ein klassisches Würfelspiel: online mit Freunden, zu zweit auf einem Handy oder gegen einen Welpen, ein Kätzchen und ein sehr schlaues Füchslein.",
     "woodwork": "Schrank, Kommode oder eine ganze Küche in 3D planen: jedes Teil mit Maß, ein Zuschnittplan für die Platten und eine Einkaufsliste. Dann Schritt für Schritt bauen.",
     "levelruler": "Eine Wasserwaage, ein Lineal in echter Größe und ein Winkelmesser, die aussehen und sich anfühlen wie echte Werkzeuge: Holz, Leder, Messing und Glas. Die Kamera prüft, ob ein Bild an der Wand gerade hängt.",
     "palette": "Nehmen Sie die Farben eines Mantels auf der Straße, eines Sonnenuntergangs oder eines Gemäldes: eine Palette aus jedem Foto, exakte Codes, Harmonien und ein Mockup Ihrer App in diesen Farben.",

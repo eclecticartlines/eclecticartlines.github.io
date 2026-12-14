@@ -62,7 +62,8 @@
           var caps = t === t.toUpperCase();
           // «DESIGN FURNITURE IN 3D» -> «Design furniture in 3D»: a word
           // with a digit keeps its case.
-          var low = (t.charAt(0) + t.slice(1).toLowerCase()).split(' ').map(function (w, i) {
+          // toLocaleLowerCase: in Turkish I -> ı and İ -> i.
+          var low = (t.charAt(0) + t.slice(1).toLocaleLowerCase(box.lang)).split(' ').map(function (w, i) {
             var orig = t.split(' ')[i];
             return /\d/.test(orig) ? orig : w;
           }).join(' ');

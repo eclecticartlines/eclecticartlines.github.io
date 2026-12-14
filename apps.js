@@ -1,6 +1,8 @@
 // The apps on the main page. Texts by language: lang/<code>.js; English is
 // the fallback for any missing text.
 window.APPS = [
+  { id: 'shutthebox', status: 'testing', kind: 'casual', page: 'apps/shut-the-box.html',
+    name: 'Shut the Box: Dice Game Online' },
   { id: 'woodwork', status: 'testing', kind: 'tools', page: 'apps/build-furniture.html',
     name: 'Build Furniture: Cut List, 3D' },
   { id: 'levelruler', status: 'testing', kind: 'tools', page: 'apps/bubble-level.html',
