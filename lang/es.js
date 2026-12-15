@@ -64,7 +64,7 @@ window.LANG.es = {
     "shutthebox": "Tirar los dados, cerrar las fichas y quedarse con la puntuación más baja. Un juego de dados clásico: con amigos online, entre dos en un mismo celular o contra un perrito, un gatito y un zorrito muy astuto.",
     "woodwork": "Diseña un clóset, un mueble o toda una cocina en 3D y obtén cada pieza con su medida, el plan de corte de los tableros y la lista de compras. Luego ármalo paso a paso.",
     "levelruler": "Un nivel de burbuja, una regla a tamaño real y un transportador que se ven y se sienten como herramientas de verdad: madera, cuero, latón y cristal. La cámara comprueba si un cuadro de la pared está recto.",
-    "palette": "Tome los colores de un abrigo en la calle, de una puesta de sol o de un cuadro: una paleta a partir de cualquier foto, códigos exactos, armonías y una maqueta de su aplicación con esos colores.",
+    "palette": "Selector de color de imagen y cámara: identificar colores y combinar colores",
     "totalproof": "Reúna todo sobre un tema: fotos, capturas, voz, documentos, notas y quién dijo qué. Exporte todo como un texto claro para un chat con IA, o como PDF.",
     "lossproof": "Un inventario habitación por habitación de lo que usted tiene: fotos, recibos, números de serie y cuánto costaría reponer cada cosa, para que una reclamación parta de pruebas y no de la memoria.",
     "houseproof": "Pruebas sobre la propia vivienda: su estado, qué se reparó y cuándo, con fotos y fechas.",

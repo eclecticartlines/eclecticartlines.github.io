@@ -64,7 +64,7 @@ window.LANG.de = {
     "shutthebox": "Würfeln, Klappen schließen und am Ende die wenigsten Punkte haben. Ein klassisches Würfelspiel: online mit Freunden, zu zweit auf einem Handy oder gegen einen Welpen, ein Kätzchen und ein sehr schlaues Füchslein.",
     "woodwork": "Schrank, Kommode oder eine ganze Küche in 3D planen: jedes Teil mit Maß, ein Zuschnittplan für die Platten und eine Einkaufsliste. Dann Schritt für Schritt bauen.",
     "levelruler": "Eine Wasserwaage, ein Lineal in echter Größe und ein Winkelmesser, die aussehen und sich anfühlen wie echte Werkzeuge: Holz, Leder, Messing und Glas. Die Kamera prüft, ob ein Bild an der Wand gerade hängt.",
-    "palette": "Nehmen Sie die Farben eines Mantels auf der Straße, eines Sonnenuntergangs oder eines Gemäldes: eine Palette aus jedem Foto, exakte Codes, Harmonien und ein Mockup Ihrer App in diesen Farben.",
+    "palette": "Color Picker für Foto und Kamera: Farbcode, Pipette, Farbkreis, Farberkennung",
     "totalproof": "Sammeln Sie alles zu einem Thema an einem Ort: Fotos, Screenshots, Sprache, Dokumente, Notizen und wer was gesagt hat. Exportieren Sie es als einen klaren Text für einen KI-Chat oder als PDF.",
     "lossproof": "Ein Verzeichnis Raum für Raum, was Sie besitzen: Fotos, Belege, Seriennummern und was der Ersatz je Stück kosten würde, damit ein Anspruch auf Beweisen beruht statt auf Erinnerung.",
     "houseproof": "Nachweise zum Haus selbst: sein Zustand, was wann repariert wurde, mit Fotos und Daten.",

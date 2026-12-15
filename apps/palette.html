@@ -3,11 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Palette: Color from Photo — Eclectic Art Lines</title>
-  <meta name="description" content="Take the colours of a coat on the street, a sunset or a painting: a palette from any photo, exact codes, harmonies, and a mockup of your app in those colours." />
+  <title>Color Palette from Image: color picker, hex color code, color wheel — Eclectic Art Lines</title>
+  <meta name="description" content="Make a color palette from any image or photo. Pick a color with the eyedropper, find its hex color code and match colors on the color wheel." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <link rel="stylesheet" href="../style.css" />
   <script src="../page.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Color Palette from Image", "alternateName": ["معرفة اللون وتنسيق الألوان", "Farbpalette: Farbe erkennen", "Colour Palette from Image", "Paleta de colores, detector", "Palette de couleur, pipette", "Color Picker: palette colori", "Color Picker: התאמת צבעים", "カラーパレット・色抽出・配色アプリ", "컬러 팔레트·컬러피커·색상 코드", "Color Picker: kleurenpalet", "Палитра цветов: цвет по фото", "Renk Paleti ve Renk Kodu Bulma"], "operatingSystem": "Android", "applicationCategory": "DesignApplication", "description": "Color picker from image and camera: hex color code, color wheel, palette maker.", "url": "https://eclecticartlines.github.io/apps/palette.html", "downloadUrl": "https://play.google.com/store/apps/details?id=com.eclecticartlines.palette", "installUrl": "https://play.google.com/store/apps/details?id=com.eclecticartlines.palette", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["en", "ru", "de", "fr", "es", "it", "nl", "tr", "ja", "ko", "he", "ar"], "featureList": ["Color palette from image or photo, camera or gallery", "Eyedropper with magnifier: HEX, RGB, HSL, HSV, CMYK, LAB and color names", "Color wheel: complementary, analogous, triad, split, tetrad", "UI mockup in light and dark, Material 3 theme from one color", "Color contrast checker (WCAG AA / AAA) and color blindness preview", "640+ design system colors: Tailwind CSS, Material, Open Color, Nord", "Export: PNG, text, CSS; in Pro ASE, ACO, ACT, Procreate, GPL, SVG, JSON, XML, CSV, YAML, TOML"], "author": {"@type": "Organization", "name": "Eclectic Art Lines", "url": "https://eclecticartlines.github.io/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I make a color palette from an image?", "acceptedAnswer": {"@type": "Answer", "text": "Open a photo or a screenshot in Color Palette from Image, or take one with the camera. The app finds the main colors and shows how much of the image each one takes. Crop the part you need, lock the colors you like and recalculate the rest."}}, {"@type": "Question", "name": "How can I find the hex color code of a color in a photo?", "acceptedAnswer": {"@type": "Answer", "text": "Touch the photo with the eyedropper: a magnifier shows the exact pixel under your finger. The color code appears in HEX, RGB, HSL, HSV, CMYK and LAB, with the color name, and is copied in one tap."}}, {"@type": "Question", "name": "Can I pick a color with the camera?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Take a photo with the camera inside the app, then pick colors from it with the eyedropper. The app works with a photo you take, not with a live camera view."}}, {"@type": "Question", "name": "How do I match colors and find a color harmony?", "acceptedAnswer": {"@type": "Answer", "text": "Open any color on the color wheel: the app shows complementary, analogous, triad, split and tetrad harmonies with codes, plus tints, shades and tones. There are also 45 ready palettes by mood."}}, {"@type": "Question", "name": "Can I make a color scheme for my app or website?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The app lays your palette out on a real app screen in light and dark, builds a Material 3 theme from one color, checks text contrast by WCAG and shows how people with color blindness see it. Pro exports theme code for Flutter and Jetpack Compose."}}, {"@type": "Question", "name": "Which file formats can I export?", "acceptedAnswer": {"@type": "Answer", "text": "PNG, text and CSS for everyone. In Pro: ASE for Illustrator, Photoshop and InDesign, ACO, ACT, Procreate swatches, GPL for GIMP, Inkscape and Krita, SVG, JSON, XML, CSV, YAML and TOML."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "The app is free to install. Picking colors, palettes of up to 10 colors, the color wheel, contrast check and the mockup are free, with ads. Pro is a one-time purchase without subscription: files for apps, theme code, all theme styles and libraries, grid editing, up to 30 colors per palette and no ads. Ads alone can also be removed with a separate purchase."}}, {"@type": "Question", "name": "What will it not do?", "acceptedAnswer": {"@type": "Answer", "text": "It does not match colors to paint brands or RAL charts, and it does not recognize colors live in the camera view. It is for Android only. Photos and palettes stay on the phone; the internet is used only for ads and purchases."}}]}</script>
 </head>
 <body data-app="palette">
 
@@ -22,21 +24,54 @@
     <div class="wrap">
       <div class="app-mark">
             <span class="app-logo"><img src="../icons/palette.png" alt="" width="34" height="34" /></span>
-            <span class="app-meta">Art &amp; Design · In testing</span>
+            <span class="app-meta">Art &amp; Design · On Google Play</span>
           </div>
-      <h2>Palette: Color from Photo</h2>
-      <p class="lede" data-lede>Take the colours of a coat on the street, a sunset or a painting: a palette from any photo, exact codes, harmonies, and a mockup of your app in those colours.</p>
+      <h2>Color Palette from Image</h2>
+      <p class="lede" data-lede>Make a color palette from any image or photo. Pick a color with the eyedropper, find its hex color code and match colors on the color wheel.</p>
 
-      <div id="desc" class="desc"></div>
-      <ul class="feats static">
-        <li>A palette from any photo, or from just the part you crop</li>
-        <li>Eyedropper with a magnifier; HEX, RGB, HSL, CMYK and LAB</li>
-        <li>UI mockup and a Material 3 theme from your colours</li>
-        <li>Contrast check and colour-blindness preview</li>
-        <li>Photos stay on the phone; the internet is used only for ads and purchases</li>
-      </ul>
+      <div id="desc" class="desc">
+        <p>Color palette from image or photo: the app finds the main colors for you. Pick a color from the image with the eyedropper, find the hex color code of any detail and match colors on the color wheel for painting, design, interiors, clothes or your own app. A color picker and color palette generator in one, made by an artist.</p>
+        <h3>Pick color from image</h3>
+        <ul><li>Take a photo with the camera or choose one from the gallery: a magazine page, a screenshot, a painting in a museum</li><li>A woman in a beautiful coat walks by? Snap her, crop just the outfit, and you have the colors of the coat, the scarf and the bag</li><li>Flowers, sea, autumn leaves, a cozy café: nature and cities are the best color teachers</li><li>See how much of the photo each color takes, the dominant colors come first</li><li>Lock the colors you love and tap “Recalculate”: the app finds new colors for the rest in the same photo</li></ul>
+        <h3>Hex color picker and color code finder</h3>
+        <ul><li>Eyedropper with a magnifier: the exact pixel under your finger, even on a tiny detail</li><li>Color codes in one tap: HEX, RGB, HSL, HSV, CMYK, LAB</li><li>Color identifier: every color gets its name, not only a code</li><li>A real color picker: saturation square, hue and gray strips, RGB / HSV / HSL sliders, any value typed by hand</li></ul>
+        <h3>Color wheel and color harmony</h3>
+        <ul><li>Color wheel: complementary, analogous, triad, split and tetrad, with codes under every color</li><li>Tints, shades and tones for every color</li><li>45 ready palettes by mood: pastel, autumn, Scandinavian, boho, sea, coffee, neon… Filter them by hue</li><li>Patterns from your palette: stripes, checks, polka dots, zigzag, mosaic</li></ul>
+        <h3>Color scheme generator for apps and websites</h3>
+        <ul><li>UI mockup: your palette laid out on a real app screen (header, cards, buttons, text) in light and dark. See at once if it works and send the mockup as an image to yourself or your team</li><li>Material theme builder: a Material 3 theme from one color, nine styles and all color roles (primary, surface, containers…), exactly what Android and Flutter developers need</li><li>Theme code for Flutter and Jetpack Compose</li><li>Scale 50–950 for every color, like Tailwind, for buttons, backgrounds and states</li><li>Color contrast checker (WCAG AA / AAA): will the text be readable on this background?</li><li>How people with color blindness see your design: protanopia, deuteranopia, tritanopia, achromatopsia</li><li>Grid editor: shift the hue, saturation or lightness of a whole row or column at once</li></ul>
+        <h3>640+ design system colors</h3>
+        <p>Tailwind CSS, Material, Open Color and Nord: the color libraries designers use every day. Copy any color, add it to favorites or make a palette from a whole family.</p>
+        <h3>For artists, designers and crafters</h3>
+        <p>Painters, digital artists, illustrators, interior designers, stylists, makeup artists, knitters and embroiderers: anyone who chooses colors for their work. Take the palette of a nature photo into your next painting, or the colors of a dress into your next outfit.</p>
+        <h3>Your palette goes where you work</h3>
+        <p>PNG, text and CSS for everyone. In Pro: ASE (Illustrator, Photoshop, InDesign), ACO, ACT, Procreate swatches, GPL (GIMP, Inkscape, Krita), SVG, JSON, XML, CSV, YAML, TOML.</p>
+        <h3>What is free and what is in Pro</h3>
+        <p>Picking colors, palettes of up to 10 colors, the color wheel, contrast check and the mockup are free; the app shows ads. Pro is a one-time purchase, no subscription: files for apps, theme code, all theme styles, all libraries, grid editing, up to 30 colors per palette, and no ads. Ads alone can also be removed separately.</p>
+        <p>Favorites for colors and whole palettes, history, a neutral gray interface that doesn’t distort colors, light and dark theme, 12 languages. Your photos and palettes stay on your phone.</p>
+        <p>Color libraries are used under their open licenses (Tailwind CSS colors, Open Color and Nord: MIT; Material colors: Apache 2.0). The names belong to their owners; this app is not affiliated with them.</p>
+      </div>
+      <div class="desc faq" lang="en">
+        <h3>Questions and answers</h3>
+        <h3>How do I make a color palette from an image?</h3>
+        <p>Open a photo or a screenshot in Color Palette from Image, or take one with the camera. The app finds the main colors and shows how much of the image each one takes. Crop the part you need, lock the colors you like and recalculate the rest.</p>
+        <h3>How can I find the hex color code of a color in a photo?</h3>
+        <p>Touch the photo with the eyedropper: a magnifier shows the exact pixel under your finger. The color code appears in HEX, RGB, HSL, HSV, CMYK and LAB, with the color name, and is copied in one tap.</p>
+        <h3>Can I pick a color with the camera?</h3>
+        <p>Yes. Take a photo with the camera inside the app, then pick colors from it with the eyedropper. The app works with a photo you take, not with a live camera view.</p>
+        <h3>How do I match colors and find a color harmony?</h3>
+        <p>Open any color on the color wheel: the app shows complementary, analogous, triad, split and tetrad harmonies with codes, plus tints, shades and tones. There are also 45 ready palettes by mood.</p>
+        <h3>Can I make a color scheme for my app or website?</h3>
+        <p>Yes. The app lays your palette out on a real app screen in light and dark, builds a Material 3 theme from one color, checks text contrast by WCAG and shows how people with color blindness see it. Pro exports theme code for Flutter and Jetpack Compose.</p>
+        <h3>Which file formats can I export?</h3>
+        <p>PNG, text and CSS for everyone. In Pro: ASE for Illustrator, Photoshop and InDesign, ACO, ACT, Procreate swatches, GPL for GIMP, Inkscape and Krita, SVG, JSON, XML, CSV, YAML and TOML.</p>
+        <h3>What does it cost?</h3>
+        <p>The app is free to install. Picking colors, palettes of up to 10 colors, the color wheel, contrast check and the mockup are free, with ads. Pro is a one-time purchase without subscription: files for apps, theme code, all theme styles and libraries, grid editing, up to 30 colors per palette and no ads. Ads alone can also be removed with a separate purchase.</p>
+        <h3>What will it not do?</h3>
+        <p>It does not match colors to paint brands or RAL charts, and it does not recognize colors live in the camera view. It is for Android only. Photos and palettes stay on the phone; the internet is used only for ads and purchases.</p>
+      </div>
 
       <div class="row">
+        <a class="btn" data-i18n="play" href="https://play.google.com/store/apps/details?id=com.eclecticartlines.palette">Google Play</a>
         <a class="btn ghost" href="../privacy/palette.html" data-i18n="privacy">Privacy policy</a>
       </div>
     </div>
