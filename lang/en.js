@@ -67,7 +67,7 @@ window.LANG.en = {
     "palette": "Color picker from image and camera: hex color code, color wheel, palette maker",
     "totalproof": "Collect everything on one topic: photos, screenshots, voice, documents, notes and who said what. Take it out as one clear text for an AI chat, or as a PDF.",
     "lossproof": "A room-by-room record of what you own: photos, receipts, serial numbers and what each thing would cost to replace, so that a claim starts from evidence instead of memory.",
-    "houseproof": "Proof about the home itself: its condition, what was repaired and when, kept with photos and dates.",
+    "houseproof": "Keep track of every repair and renovation in your home: costs, receipts, warranties and photos before and after.",
     "transvoice": "Translate a book and listen to it as an audiobook in your language. The whole book is translated on your phone, offline, and read aloud sentence by sentence.",
     "reader": "Photograph a page or open a PDF and listen to it. Built for the hard cases other readers refuse: scanned books, photocopies, out-of-print editions.",
     "kuyumcu": "A stock book for jewellers: the showcase by karat, sales and profit, with the gold price entered as a single number.",

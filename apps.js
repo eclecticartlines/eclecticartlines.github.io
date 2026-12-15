@@ -14,7 +14,7 @@ window.APPS = [
   { id: 'lossproof', status: 'play', kind: 'utility', page: 'apps/lossproof.html',
     name: 'LossProof: Home Inventory', play: 'com.eclecticartlines.lossproof' },
   { id: 'houseproof', status: 'play', kind: 'utility', page: 'apps/houseproof.html',
-    name: 'HouseProof: Home Repair Log', play: 'com.eclecticartlines.houseproof' },
+    name: 'Home Maintenance Tracker', play: 'com.eclecticartlines.houseproof' },
   { id: 'transvoice', status: 'play', kind: 'reader', page: 'apps/book-translator.html',
     name: 'Translate Book to Audiobook', play: 'com.eclecticartlines.transvoice' },
   { id: 'altin', status: 'play', kind: 'utility', page: 'apps/altin-takip-defteri.html',

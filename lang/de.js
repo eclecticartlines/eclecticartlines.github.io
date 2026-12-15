@@ -67,7 +67,7 @@ window.LANG.de = {
     "palette": "Color Picker für Foto und Kamera: Farbcode, Pipette, Farbkreis, Farberkennung",
     "totalproof": "Sammeln Sie alles zu einem Thema an einem Ort: Fotos, Screenshots, Sprache, Dokumente, Notizen und wer was gesagt hat. Exportieren Sie es als einen klaren Text für einen KI-Chat oder als PDF.",
     "lossproof": "Ein Verzeichnis Raum für Raum, was Sie besitzen: Fotos, Belege, Seriennummern und was der Ersatz je Stück kosten würde, damit ein Anspruch auf Beweisen beruht statt auf Erinnerung.",
-    "houseproof": "Nachweise zum Haus selbst: sein Zustand, was wann repariert wurde, mit Fotos und Daten.",
+    "houseproof": "Jede Renovierung und Reparatur festhalten: Kosten, Belege, Garantien und Vorher-nachher-Bilder.",
     "transvoice": "Bücher von Englisch auf Deutsch übersetzen und als Hörbuch anhören. Das ganze Buch wird direkt auf dem Handy übersetzt, offline, und Satz für Satz vorgelesen.",
     "reader": "Fotografieren Sie eine Seite oder öffnen Sie ein PDF und hören Sie zu. Gemacht für schwierige Fälle, die andere Reader ablehnen: gescannte Bücher, Fotokopien, vergriffene Ausgaben.",
     "kuyumcu": "Ein Warenbuch für Juweliere: die Auslage nach Karat, Verkäufe und Gewinn, der Goldpreis als eine einzige Zahl eingetragen.",

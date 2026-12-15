@@ -67,7 +67,7 @@ window.LANG.es = {
     "palette": "Selector de color de imagen y cámara: identificar colores y combinar colores",
     "totalproof": "Reúna todo sobre un tema: fotos, capturas, voz, documentos, notas y quién dijo qué. Exporte todo como un texto claro para un chat con IA, o como PDF.",
     "lossproof": "Un inventario habitación por habitación de lo que usted tiene: fotos, recibos, números de serie y cuánto costaría reponer cada cosa, para que una reclamación parta de pruebas y no de la memoria.",
-    "houseproof": "Pruebas sobre la propia vivienda: su estado, qué se reparó y cuándo, con fotos y fechas.",
+    "houseproof": "Todas las reformas y reparaciones de casa: gastos, facturas, garantías y fotos de antes y después.",
     "transvoice": "Traducir libros de inglés a español y escucharlos como audiolibro. Todo el libro se traduce en el teléfono, sin internet, y se lee en voz alta frase por frase.",
     "reader": "Fotografíe una página o abra un PDF y escuche. Pensado para los casos difíciles que otros lectores rechazan: libros escaneados, fotocopias, ediciones descatalogadas.",
     "kuyumcu": "Un libro de existencias para joyeros: el escaparate por quilates, las ventas y el beneficio, con el precio del oro introducido como un solo número.",
