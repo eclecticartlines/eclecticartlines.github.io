@@ -66,7 +66,7 @@ window.LANG.it = {
     "levelruler": "Una livella a bolla, un righello a grandezza reale e un goniometro che sembrano e si sentono come veri strumenti: legno, pelle, ottone e vetro. La fotocamera controlla se un quadro alla parete è dritto.",
     "palette": "Palette colori da foto e fotocamera: tavolozza dei colori e ruota dei colori",
     "totalproof": "Raccoglie tutto su un argomento: foto, schermate, voce, documenti, note e chi ha detto cosa. Lo esporta come un testo chiaro per una chat con l’IA, o come PDF.",
-    "lossproof": "Un inventario stanza per stanza di ciò che possiede: foto, scontrini, numeri di serie e quanto costerebbe sostituire ogni cosa, così una richiesta parte da prove e non dalla memoria.",
+    "lossproof": "Inventario di casa con foto: tutto ciò che possiedi, stanza per stanza, con scontrini, garanzie e numeri di serie, e la denuncia all'assicurazione in PDF se succede qualcosa.",
     "houseproof": "Ogni lavoro e riparazione in casa: spese, ricevute, garanzie e foto prima e dopo.",
     "transvoice": "Tradurre un libro da inglese a italiano e ascoltarlo come audiolibro. Tutto il libro viene tradotto sul telefono, offline, e letto ad alta voce frase per frase.",
     "reader": "Fotografi una pagina o apra un PDF e ascolti. Pensato per i casi difficili che altri lettori rifiutano: libri scansionati, fotocopie, edizioni fuori catalogo.",

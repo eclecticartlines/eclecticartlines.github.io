@@ -66,7 +66,7 @@ window.LANG.fr = {
     "levelruler": "Un niveau à bulle, une règle à taille réelle et un rapporteur qui ont l’aspect et le toucher de vrais outils : bois, cuir, laiton et verre. L’appareil photo vérifie si un tableau au mur est bien droit.",
     "palette": "Color picker photo et caméra : trouver la couleur exacte, code couleur, nuancier",
     "totalproof": "Rassemblez tout sur un même sujet : photos, captures d’écran, voix, documents, notes et qui a dit quoi. Exportez le tout en un texte clair pour une conversation avec une IA, ou en PDF.",
-    "lossproof": "Un inventaire pièce par pièce de ce que vous possédez : photos, reçus, numéros de série et le coût de remplacement de chaque objet, pour qu’une déclaration parte de preuves plutôt que de souvenirs.",
+    "lossproof": "L'inventaire de la maison avec photos : tout ce que vous possédez, pièce par pièce, avec factures, garanties et numéros de série, et la déclaration de sinistre en PDF si quelque chose arrive.",
     "houseproof": "Le suivi des travaux de la maison : dépenses, factures, garanties et photos avant/après.",
     "transvoice": "Traduire un livre anglais en français et l’écouter en livre audio. Tout le livre est traduit sur le téléphone, hors ligne, et lu à voix haute phrase par phrase.",
     "reader": "Photographiez une page ou ouvrez un PDF et écoutez. Conçu pour les cas difficiles que d’autres lecteurs refusent : livres scannés, photocopies, éditions épuisées.",

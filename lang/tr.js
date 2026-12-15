@@ -66,7 +66,7 @@ window.LANG.tr = {
     "levelruler": "Gerçek birer alet gibi görünen ve hissettiren bir su terazisi, gerçek ölçekli cetvel ve açıölçer: ahşap, deri, pirinç ve cam. Kamera, duvardaki tablonun düz asılıp asılmadığını kontrol eder.",
     "palette": "Renk seçici ve damlalık: renk çarkı, renk uyumu ve renk kombinasyonu",
     "totalproof": "Bir konudaki her şeyi tek yerde toplayın: fotoğraflar, ekran görüntüleri, ses, belgeler, notlar ve kimin ne dediği. Hepsini bir yapay zekâ sohbetine tek bir net metin olarak ya da PDF olarak çıkarın.",
-    "lossproof": "Neye sahip olduğunuzun odalara göre kaydı: fotoğraflar, fişler, seri numaraları ve her eşyanın yeniden kaça mal olacağı; böylece bir hasar talebi hafızadan değil kanıttan başlar.",
+    "lossproof": "Fotoğraflı ev eşyası envanteri: sahip olduğunuz her şey, oda oda, faturalar, garantiler ve seri numaralarıyla; bir şey olursa PDF sigorta hasar başvurusu.",
     "houseproof": "Evdeki her tadilat ve tamirat: masraflar, faturalar, garantiler, önce ve sonra fotoğrafları.",
     "transvoice": "Kitabı İngilizceden Türkçeye çevirin ve sesli kitap gibi dinleyin. Kitabın tamamı telefonda, internetsiz çevrilir ve cümle cümle sesli okunur.",
     "reader": "Bir sayfayı fotoğraflayın ya da bir PDF açın ve dinleyin. Diğer okuyucuların reddettiği zor durumlar için: taranmış kitaplar, fotokopiler, baskısı tükenmiş kitaplar.",

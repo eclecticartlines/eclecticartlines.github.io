@@ -66,7 +66,7 @@ window.LANG.en = {
     "levelruler": "A spirit level, a true-size ruler and a protractor that look and feel like real tools: wood, leather, brass and glass. The camera checks whether a picture on the wall hangs straight.",
     "palette": "Color picker from image and camera: hex color code, color wheel, palette maker",
     "totalproof": "Collect everything on one topic: photos, screenshots, voice, documents, notes and who said what. Take it out as one clear text for an AI chat, or as a PDF.",
-    "lossproof": "A room-by-room record of what you own: photos, receipts, serial numbers and what each thing would cost to replace, so that a claim starts from evidence instead of memory.",
+    "lossproof": "A home inventory with photos: everything you own, room by room, with receipts, warranties and serial numbers, and an insurance claim in PDF when something happens.",
     "houseproof": "Keep track of every repair and renovation in your home: costs, receipts, warranties and photos before and after.",
     "transvoice": "Translate a book and listen to it as an audiobook in your language. The whole book is translated on your phone, offline, and read aloud sentence by sentence.",
     "reader": "Photograph a page or open a PDF and listen to it. Built for the hard cases other readers refuse: scanned books, photocopies, out-of-print editions.",
