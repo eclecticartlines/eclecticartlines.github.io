@@ -74,7 +74,7 @@ window.LANG.en = {
     "altin": "A private notebook for the gold you keep at home: grams, carat, where each piece came from, what it cost and what it would fetch today.",
     "masallar": "412 fairy tales and 55 hours of narration in fifteen collections: Keloğlan and Nasreddin Hoca, the Turkic world and the Silk Road, Grimm, Andersen, Aesop.",
     "cozyclean": "Every level hides something under the dirt: a vintage carpet, a copper pan, a stained-glass window. Swipe, and watch it appear layer by layer.",
-    "coloring": "166 hand-drawn pages in 8 collections. Smart coloring finds the tiny details and fills them in one tap, then the finished page becomes a postcard.",
+    "coloring": "166 detailed pages in 8 collections: animals, flowers, mandalas. Tap to color, let smart coloring fill the tiny details, then turn the finished page into a postcard.",
     "puzzle": "Turn any photo from your gallery into a jigsaw puzzle, or take apart one of 340+ original pictures, around sixty of them my own paintings.",
     "spacenote": "Private notes with a fingerprint and password lock: lists and voice notes.",
     "spacehabit": "A habit tracker and goal planner: a 100-day challenge with streaks, reminders, a calendar and a widget.",

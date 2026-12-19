@@ -74,7 +74,7 @@ window.LANG.es = {
     "altin": "Un cuaderno privado para el oro que guarda en casa: gramos, quilates, de dónde vino cada pieza, cuánto costó y cuánto valdría hoy.",
     "masallar": "412 cuentos y 55 horas de narración en quince colecciones: Keloğlan y Nasreddin Hoca, el mundo túrquico y la Ruta de la Seda, Grimm, Andersen, Esopo.",
     "cozyclean": "Cada nivel esconde algo bajo la suciedad: una alfombra antigua, una sartén de cobre, una vidriera. Deslice y véalo aparecer capa a capa.",
-    "coloring": "166 páginas dibujadas a mano en 8 colecciones. El coloreado inteligente encuentra los detalles más pequeños y los rellena con un toque; después, la página terminada se convierte en una postal.",
+    "coloring": "166 páginas llenas de detalles en 8 colecciones: animales, flores, mandalas. Colorea con un toque, deja los detalles pequeños al coloreado inteligente y convierte tu dibujo en una postal.",
     "puzzle": "Convierta cualquier foto de su galería en un puzle, o desmonte una de 340+ imágenes originales, unas sesenta de ellas mis propios cuadros.",
     "spacenote": "Notas privadas con huella digital y contraseña: listas y notas de voz.",
     "spacehabit": "Un seguimiento de hábitos y planificador de metas: un reto de 100 días con rachas, recordatorios, calendario y widget.",
