@@ -63,7 +63,7 @@ window.LANG.it = {
   "apps": {
     "shutthebox": "Lanciare i dadi, chiudere le tessere e restare con il punteggio più basso. Un gioco di dadi classico: online con gli amici, in due sullo stesso telefono o contro un cagnolino, un gattino e una volpetta molto furba.",
     "woodwork": "Progetta un armadio, un mobile o un’intera cucina in 3D: ogni pezzo con la sua misura, lo schema di taglio dei pannelli e la lista della spesa. Poi montalo passo per passo.",
-    "levelruler": "Una livella a bolla, un righello a grandezza reale e un goniometro che sembrano e si sentono come veri strumenti: legno, pelle, ottone e vetro. La fotocamera controlla se un quadro alla parete è dritto.",
+    "levelruler": "Controllare se un quadro o una mensola è in bolla, misurare anello, angoli e lunghezze con il telefono. Livella, righello e goniometro sembrano veri strumenti: legno, pelle, ottone e vetro.",
     "palette": "Palette colori da foto e fotocamera: tavolozza dei colori e ruota dei colori",
     "totalproof": "Raccoglie tutto su un argomento: foto, schermate, voce, documenti, note e chi ha detto cosa. Lo esporta come un testo chiaro per una chat con l’IA, o come PDF.",
     "lossproof": "Inventario di casa con foto: tutto ciò che possiedi, stanza per stanza, con scontrini, garanzie e numeri di serie, e la denuncia all'assicurazione in PDF se succede qualcosa.",

@@ -63,7 +63,7 @@ window.LANG.de = {
   "apps": {
     "shutthebox": "Würfeln, Klappen schließen und am Ende die wenigsten Punkte haben. Ein klassisches Würfelspiel: online mit Freunden, zu zweit auf einem Handy oder gegen einen Welpen, ein Kätzchen und ein sehr schlaues Füchslein.",
     "woodwork": "Schrank, Kommode oder eine ganze Küche in 3D planen: jedes Teil mit Maß, ein Zuschnittplan für die Platten und eine Einkaufsliste. Dann Schritt für Schritt bauen.",
-    "levelruler": "Eine Wasserwaage, ein Lineal in echter Größe und ein Winkelmesser, die aussehen und sich anfühlen wie echte Werkzeuge: Holz, Leder, Messing und Glas. Die Kamera prüft, ob ein Bild an der Wand gerade hängt.",
+    "levelruler": "Prüfen, ob ein Bild oder Regal gerade ist, Ringgröße, Winkel und Längen mit dem Handy messen. Wasserwaage, Lineal und Winkelmesser sehen aus wie echte Werkzeuge: Holz, Leder, Messing und Glas.",
     "palette": "Color Picker für Foto und Kamera: Farbcode, Pipette, Farbkreis, Farberkennung",
     "totalproof": "Sammeln Sie alles zu einem Thema an einem Ort: Fotos, Screenshots, Sprache, Dokumente, Notizen und wer was gesagt hat. Exportieren Sie es als einen klaren Text für einen KI-Chat oder als PDF.",
     "lossproof": "Inventarliste für den Haushalt mit Fotos: alles, was Sie besitzen, Raum für Raum, mit Belegen, Garantien und Seriennummern, und im Schadensfall die Meldung an die Versicherung als PDF.",

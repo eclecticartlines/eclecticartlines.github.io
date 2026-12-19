@@ -63,7 +63,7 @@ window.LANG.fr = {
   "apps": {
     "shutthebox": "Lancer les dés, fermer les clapets et garder le plus petit score. Un jeu de dés classique : en ligne entre amis, à deux sur le même téléphone ou contre un chiot, un chaton et un renardeau très malin.",
     "woodwork": "Concevez une armoire, un meuble ou toute une cuisine en 3D : chaque pièce avec sa cote, un plan de découpe des panneaux et la liste d’achats. Puis montez-le pas à pas.",
-    "levelruler": "Un niveau à bulle, une règle à taille réelle et un rapporteur qui ont l’aspect et le toucher de vrais outils : bois, cuir, laiton et verre. L’appareil photo vérifie si un tableau au mur est bien droit.",
+    "levelruler": "Vérifier qu’un cadre ou une étagère est droit, mesurer sa taille de bague, des angles et des longueurs avec le téléphone. Le niveau, la règle et le rapporteur ressemblent à de vrais outils : bois, cuir, laiton et verre.",
     "palette": "Color picker photo et caméra : trouver la couleur exacte, code couleur, nuancier",
     "totalproof": "Rassemblez tout sur un même sujet : photos, captures d’écran, voix, documents, notes et qui a dit quoi. Exportez le tout en un texte clair pour une conversation avec une IA, ou en PDF.",
     "lossproof": "L'inventaire de la maison avec photos : tout ce que vous possédez, pièce par pièce, avec factures, garanties et numéros de série, et la déclaration de sinistre en PDF si quelque chose arrive.",

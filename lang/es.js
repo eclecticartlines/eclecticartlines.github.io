@@ -63,7 +63,7 @@ window.LANG.es = {
   "apps": {
     "shutthebox": "Tirar los dados, cerrar las fichas y quedarse con la puntuación más baja. Un juego de dados clásico: con amigos online, entre dos en un mismo celular o contra un perrito, un gatito y un zorrito muy astuto.",
     "woodwork": "Diseña un clóset, un mueble o toda una cocina en 3D y obtén cada pieza con su medida, el plan de corte de los tableros y la lista de compras. Luego ármalo paso a paso.",
-    "levelruler": "Un nivel de burbuja, una regla a tamaño real y un transportador que se ven y se sienten como herramientas de verdad: madera, cuero, latón y cristal. La cámara comprueba si un cuadro de la pared está recto.",
+    "levelruler": "Comprobar si un cuadro o un estante está recto, medir la talla de anillo, ángulos y longitudes con el teléfono. El nivel, la regla y el transportador parecen herramientas de verdad: madera, cuero, latón y cristal.",
     "palette": "Selector de color de imagen y cámara: identificar colores y combinar colores",
     "totalproof": "Reúna todo sobre un tema: fotos, capturas, voz, documentos, notas y quién dijo qué. Exporte todo como un texto claro para un chat con IA, o como PDF.",
     "lossproof": "Inventario de casa con fotos: todo lo que tienes, habitación por habitación, con facturas, garantías y números de serie, y el parte para el seguro en PDF si pasa algo.",

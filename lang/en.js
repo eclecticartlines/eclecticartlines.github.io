@@ -63,7 +63,7 @@ window.LANG.en = {
   "apps": {
     "shutthebox": "Roll the dice, shut the tiles, keep the lowest score. A classic dice game with friends online, on one phone, or against a puppy, a kitten and one very clever fox.",
     "woodwork": "Design a closet, a cabinet or a whole kitchen in 3D and get every part with its size, a cutting plan for the sheets and a list of what to buy. Then build it step by step.",
-    "levelruler": "A spirit level, a true-size ruler and a protractor that look and feel like real tools: wood, leather, brass and glass. The camera checks whether a picture on the wall hangs straight.",
+    "levelruler": "Check whether a picture or a shelf is level, measure ring size, angles and lengths with your phone. The level, ruler and protractor look like real tools: wood, leather, brass and glass.",
     "palette": "Color picker from image and camera: hex color code, color wheel, palette maker",
     "totalproof": "Collect everything on one topic: photos, screenshots, voice, documents, notes and who said what. Take it out as one clear text for an AI chat, or as a PDF.",
     "lossproof": "A home inventory with photos: everything you own, room by room, with receipts, warranties and serial numbers, and an insurance claim in PDF when something happens.",
