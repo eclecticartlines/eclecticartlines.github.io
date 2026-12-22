@@ -65,7 +65,7 @@ window.LANG.it = {
     "woodwork": "Progetta un armadio, un mobile o un’intera cucina in 3D: ogni pezzo con la sua misura, lo schema di taglio dei pannelli e la lista della spesa. Poi montalo passo per passo.",
     "levelruler": "Controllare se un quadro o una mensola è in bolla, misurare anello, angoli e lunghezze con il telefono. Livella, righello e goniometro sembrano veri strumenti: legno, pelle, ottone e vetro.",
     "palette": "Palette colori da foto e fotocamera: tavolozza dei colori e ruota dei colori",
-    "totalproof": "Raccoglie tutto su un argomento: foto, schermate, voce, documenti, note e chi ha detto cosa. Lo esporta come un testo chiaro per una chat con l’IA, o come PDF.",
+    "totalproof": "Prompt IA dalle tue foto, note vocali e documenti: un prompt chiaro per ChatGPT, Claude, Gemini o qualsiasi IA. Note vocali in testo e testo dalle immagini offline, oppure un PDF con foto e note.",
     "lossproof": "Inventario di casa con foto: tutto ciò che possiedi, stanza per stanza, con scontrini, garanzie e numeri di serie, e la denuncia all'assicurazione in PDF se succede qualcosa.",
     "houseproof": "Ogni lavoro e riparazione in casa: spese, ricevute, garanzie e foto prima e dopo.",
     "transvoice": "Tradurre un libro da inglese a italiano e ascoltarlo come audiolibro. Tutto il libro viene tradotto sul telefono, offline, e letto ad alta voce frase per frase.",

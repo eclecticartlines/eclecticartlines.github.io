@@ -65,7 +65,7 @@ window.LANG.de = {
     "woodwork": "Schrank, Kommode oder eine ganze Küche in 3D planen: jedes Teil mit Maß, ein Zuschnittplan für die Platten und eine Einkaufsliste. Dann Schritt für Schritt bauen.",
     "levelruler": "Prüfen, ob ein Bild oder Regal gerade ist, Ringgröße, Winkel und Längen mit dem Handy messen. Wasserwaage, Lineal und Winkelmesser sehen aus wie echte Werkzeuge: Holz, Leder, Messing und Glas.",
     "palette": "Color Picker für Foto und Kamera: Farbcode, Pipette, Farbkreis, Farberkennung",
-    "totalproof": "Sammeln Sie alles zu einem Thema an einem Ort: Fotos, Screenshots, Sprache, Dokumente, Notizen und wer was gesagt hat. Exportieren Sie es als einen klaren Text für einen KI-Chat oder als PDF.",
+    "totalproof": "AI Prompt Builder: Aus Fotos, Sprachnotizen und Dokumenten wird ein klarer KI Prompt für ChatGPT, Claude, Gemini oder jede KI. Sprache zu Text und Text aus Bild offline, oder ein PDF aus Bildern und Notizen.",
     "lossproof": "Inventarliste für den Haushalt mit Fotos: alles, was Sie besitzen, Raum für Raum, mit Belegen, Garantien und Seriennummern, und im Schadensfall die Meldung an die Versicherung als PDF.",
     "houseproof": "Jede Renovierung und Reparatur festhalten: Kosten, Belege, Garantien und Vorher-nachher-Bilder.",
     "transvoice": "Bücher von Englisch auf Deutsch übersetzen und als Hörbuch anhören. Das ganze Buch wird direkt auf dem Handy übersetzt, offline, und Satz für Satz vorgelesen.",

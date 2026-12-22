@@ -65,7 +65,7 @@ window.LANG.tr = {
     "woodwork": "Dolabı, komodini ya da bütün bir mutfağı 3D tasarla: her parça ölçüsüyle, levha kesim planı ve alınacaklar listesi. Sonra adım adım kendin yap.",
     "levelruler": "Tablonun ya da rafın düz olup olmadığını kontrol etme, telefonla yüzük ölçüsü alma, açı ve uzunluk ölçme. Su terazisi, cetvel ve iletki gerçek alet gibi görünür: ahşap, deri, pirinç ve cam.",
     "palette": "Renk seçici ve damlalık: renk çarkı, renk uyumu ve renk kombinasyonu",
-    "totalproof": "Bir konudaki her şeyi tek yerde toplayın: fotoğraflar, ekran görüntüleri, ses, belgeler, notlar ve kimin ne dediği. Hepsini bir yapay zekâ sohbetine tek bir net metin olarak ya da PDF olarak çıkarın.",
+    "totalproof": "Yapay zeka prompt: fotoğraf, sesli not ve belgelerden ChatGPT, Claude, Gemini ya da herhangi bir yapay zeka için tek ve net bir prompt. Sesi yazıya çevirme ve resimden yazıya internetsiz; ya da fotoğrafları PDF yapma.",
     "lossproof": "Fotoğraflı ev eşyası envanteri: sahip olduğunuz her şey, oda oda, faturalar, garantiler ve seri numaralarıyla; bir şey olursa PDF sigorta hasar başvurusu.",
     "houseproof": "Evdeki her tadilat ve tamirat: masraflar, faturalar, garantiler, önce ve sonra fotoğrafları.",
     "transvoice": "Kitabı İngilizceden Türkçeye çevirin ve sesli kitap gibi dinleyin. Kitabın tamamı telefonda, internetsiz çevrilir ve cümle cümle sesli okunur.",

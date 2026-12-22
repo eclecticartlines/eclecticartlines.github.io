@@ -65,7 +65,7 @@ window.LANG.en = {
     "woodwork": "Design a closet, a cabinet or a whole kitchen in 3D and get every part with its size, a cutting plan for the sheets and a list of what to buy. Then build it step by step.",
     "levelruler": "Check whether a picture or a shelf is level, measure ring size, angles and lengths with your phone. The level, ruler and protractor look like real tools: wood, leather, brass and glass.",
     "palette": "Color picker from image and camera: hex color code, color wheel, palette maker",
-    "totalproof": "Collect everything on one topic: photos, screenshots, voice, documents, notes and who said what. Take it out as one clear text for an AI chat, or as a PDF.",
+    "totalproof": "AI prompt builder: turn photos, voice notes and documents into one clear prompt for ChatGPT, Claude, Gemini or any AI. Voice to text and image to text offline, or a PDF from photos and notes.",
     "lossproof": "A home inventory with photos: everything you own, room by room, with receipts, warranties and serial numbers, and an insurance claim in PDF when something happens.",
     "houseproof": "Keep track of every repair and renovation in your home: costs, receipts, warranties and photos before and after.",
     "transvoice": "Translate a book and listen to it as an audiobook in your language. The whole book is translated on your phone, offline, and read aloud sentence by sentence.",

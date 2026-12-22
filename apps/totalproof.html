@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TotalProof — Eclectic Art Lines</title>
-  <meta name="description" content="Collect everything on one topic — photos, screenshots, voice, documents, notes and who said what — and take it out as one clear text for an AI chat, or as a PDF. Collected, not concluded: it keeps your materials and assumptions, it gives no advice." />
+  <title>TotalProof: AI Prompt Builder — Eclectic Art Lines</title>
+  <meta name="description" content="AI prompt builder: turn photos, voice notes and documents into one clear prompt for ChatGPT, Claude, Gemini or any AI. Voice to text and image to text offline, or a PDF from photos and notes." />
   <link rel="icon" type="image/png" href="../favicon.png" />
   <link rel="stylesheet" href="../style.css" />
   <script src="../page.js" defer></script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "TotalProof", "operatingSystem": "Android", "applicationCategory": "UtilitiesApplication", "description": "Collect everything on one topic: photos, voice, video, documents, notes and who said what, lined up by date, then turned into one prompt for the AI you use (ChatGPT, Claude, Gemini, DeepSeek or any other), or a PDF archive. It collects; it gives no advice.", "url": "https://eclecticartlines.github.io/apps/totalproof.html", "downloadUrl": "https://play.google.com/store/apps/details?id=com.eclecticartlines.totalproof", "installUrl": "https://play.google.com/store/apps/details?id=com.eclecticartlines.totalproof", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": ["https://eclecticartlines.com/apps/totalproof"], "author": {"@type": "Organization", "name": "Eclectic Art Lines", "url": "https://eclecticartlines.github.io/"}, "featureList": ["Free: 3 topics with every feature; a yearly subscription removes the limit on the number of topics.", "Private: no account, no cloud; the app has no internet permission; encrypted database.", "Reads text in photos and PDFs and transcribes speech in 13 languages on the phone."]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "TotalProof: AI Prompt Builder", "alternateName": ["TotalProof", "TotalProof: создать промт ИИ", "TotalProof: Yapay Zeka Prompt", "TotalProof: crear prompt IA", "TotalProof: AIプロンプト作成", "TotalProof: AI 프롬프트 생성"], "operatingSystem": "Android", "applicationCategory": "UtilitiesApplication", "description": "AI prompt builder: turn photos, voice notes and documents into one clear prompt for ChatGPT, Claude, Gemini or any AI. Voice to text and image to text offline, or a PDF from photos and notes.", "url": "https://eclecticartlines.github.io/apps/totalproof.html", "downloadUrl": "https://play.google.com/store/apps/details?id=com.eclecticartlines.totalproof", "installUrl": "https://play.google.com/store/apps/details?id=com.eclecticartlines.totalproof", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": ["https://eclecticartlines.com/apps/totalproof"], "author": {"@type": "Organization", "name": "Eclectic Art Lines", "url": "https://eclecticartlines.github.io/"}, "featureList": ["Free: 3 topics with every feature; a yearly subscription removes the limit on the number of topics.", "Private: no account; the app has no internet permission; encrypted database.", "Voice to text in 13 languages and text recognition in photos and PDFs, offline on the phone.", "No AI inside: it builds the prompt, the AI you choose answers."]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I build an AI prompt from my photos and voice notes?", "acceptedAnswer": {"@type": "Answer", "text": "Create a topic in TotalProof and add what you have: photos, voice notes, videos, screenshots, documents, links and notes. Tap \"Prompt for AI\": the app writes one prompt with everything dated and in order, for ChatGPT, Claude, Gemini, DeepSeek, Copilot or any other AI, and sends the photos with it."}}, {"@type": "Question", "name": "Can I turn voice notes into text offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Speech in voice notes and videos is transcribed on the phone in 13 languages. The speech model arrives through Google Play once; after that it works without the internet."}}, {"@type": "Question", "name": "Can it extract text from an image or a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Text recognition (OCR) reads photos, screenshots and scanned PDFs in Latin script, Cyrillic, Arabic, Chinese, Japanese and Korean. A PDF with its own text is read as it is."}}, {"@type": "Question", "name": "Is there an AI inside TotalProof?", "acceptedAnswer": {"@type": "Answer", "text": "No. TotalProof builds the prompt; the AI you choose answers. You paste the answer back, and the app helps you sort its ideas into Take, No and Maybe."}}, {"@type": "Question", "name": "Is it a prompt generator for pictures?", "acceptedAnswer": {"@type": "Answer", "text": "No. It writes a prompt about your own situation from your own material, so a text AI can answer about it. It does not write prompts for image generators."}}, {"@type": "Question", "name": "Can I make a PDF from photos and notes?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The PDF archive is for a person: a cover with contents, facts, people, photos, video frames and notes."}}, {"@type": "Question", "name": "Is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "The app has no internet permission and asks for no account. Texts, people and facts are kept in an encrypted database on the phone; files stay in the app's private folder."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Free: 3 topics with every feature. A yearly subscription removes the limit on the number of topics."}}]}</script>
 </head>
 <body data-app="totalproof">
 
@@ -25,15 +26,56 @@
             <span class="app-logo"><img src="../icons/totalproof.png" alt="" width="34" height="34" /></span>
             <span class="app-meta">Utility · On Google Play</span>
           </div>
-      <h2>TotalProof</h2>
-      <p class="lede" data-lede data-keep>Collect everything on one topic — photos, screenshots, voice, documents, notes and who said what — and take it out as one clear text for an AI chat, or as a PDF. Collected, not concluded: it keeps your materials and assumptions, it gives no advice.</p>
+      <h2>TotalProof: AI Prompt Builder</h2>
+      <p class="lede" data-lede data-keep>AI prompt builder: turn photos, voice notes and documents into one clear prompt for ChatGPT, Claude, Gemini or any AI. Voice to text and image to text offline, or a PDF from photos and notes.</p>
 
-      <div id="desc" class="desc"></div>
-      <ul class="feats static">
-        <li>A batch for each topic: photos, voice, documents, notes, people and facts</li>
-        <li>One dump with a ready prompt for ChatGPT, Claude, Gemini or DeepSeek — or a PDF</li>
-        <li>No internet access, no account, no built-in AI — nothing leaves the phone unless you send it</li>
-      </ul>
+      <div id="desc" class="desc">
+        <p>TotalProof is an AI prompt builder: it turns your photos, voice notes, videos, screenshots and documents into one clear prompt for the AI you use. Voice to text, image to text and PDF to text happen right on your phone, offline, with no account.</p>
+        <h3>Why a prompt maker for your own material</h3>
+        <p>An AI answers only what it sees. Give it a fragment and you get an answer about a fragment. TotalProof is a prompt generator for your own situation: the AI gets its facts — collected, dated and in order.</p>
+        <h3>How it works</h3>
+        <ol><li>Create a topic: one task — a home repair, a car repair, studies, a project, a move, research, a creative idea.</li><li>Add whatever you have. Nothing is required.</li><li>Tap &quot;Prompt for AI&quot;, copy it or send it as a file with the photos, and paste the answer back.</li></ol>
+        <h3>Voice notes to text</h3>
+        <p>Record voice notes and transcribe them offline. Audio to text works in 13 languages; video to text too — the speech from a video becomes words.</p>
+        <h3>Image to text and PDF to text</h3>
+        <p>Scan text from an image: photos, screenshots, scanned PDFs. Text recognition (OCR) reads Latin script, Russian, Arabic, Chinese, Japanese and Korean. A PDF with its own text is read as it is.</p>
+        <h3>Extract frames from a video</h3>
+        <p>Pick the exact moment and take a frame — it goes to the AI as a picture.</p>
+        <h3>Notes with photos, people and facts</h3>
+        <ul><li>Photo notes, voice notes and written notes in one place, by date — a timeline of your task</li><li>Remember people: who said what, their role, how reliable you find them</li><li>Gather facts: who confirms, who disagrees, who is silent, what backs them up</li><li>Keep a &quot;What is missing&quot; list and your question to the AI</li></ul>
+        <h3>Prompts for ChatGPT, Claude, Gemini, DeepSeek, Copilot and others</h3>
+        <ul><li>The prompt is data, not a role: rely on the materials, mark general knowledge, invent nothing</li><li>A long prompt is split into parts that fit the chosen AI</li><li>&quot;Only what&#x27;s new&quot;: the next prompt to the same AI continues the conversation</li><li>Paste the AI&#x27;s answer back and sort its ideas into Take, No, Maybe; an idea you take becomes a fact</li><li>Links and AI answers arrive through &quot;Share&quot; from the browser and chats</li></ul>
+        <h3>Make a PDF from photos and notes</h3>
+        <p>A PDF archive for a person: cover with contents, facts, people, photos, video frames, notes.</p>
+        <h3>Private notes, offline</h3>
+        <p>The app has no internet access and asks for no account. Texts, people and facts are kept in an encrypted database on your phone; files stay in the app&#x27;s private folder. Move to a new phone directly, phone to phone, or as an encrypted file under your password.</p>
+        <h3>For the meticulous</h3>
+        <p>Master mode adds SHA-256 file fingerprints to the PDF and the place a video was filmed to the prompt. Any topic exports as a ZIP with the original files. The trash keeps deleted items for 30 days. Everything saved can be edited.</p>
+        <h3>Honestly</h3>
+        <p>There is no AI inside TotalProof: it builds the prompt, and the AI you choose answers. It collects your assumptions, not facts, gives no advice and does not replace a specialist. It is for people who know that an AI works with what it is given — and want to give it the best.</p>
+        <p>13 interface languages, light and dark look. Free: 3 topics and every feature; a yearly subscription removes the limit on topics. Speech and text recognition models arrive through Google Play once.</p>
+        <p>TotalProof is not affiliated with the companies that make the AIs named here.</p>
+      </div>
+
+      <div class="desc faq" lang="en">
+        <h3>Questions and answers</h3>
+        <h3>How do I build an AI prompt from my photos and voice notes?</h3>
+        <p>Create a topic in TotalProof and add what you have: photos, voice notes, videos, screenshots, documents, links and notes. Tap &quot;Prompt for AI&quot;: the app writes one prompt with everything dated and in order, for ChatGPT, Claude, Gemini, DeepSeek, Copilot or any other AI, and sends the photos with it.</p>
+        <h3>Can I turn voice notes into text offline?</h3>
+        <p>Yes. Speech in voice notes and videos is transcribed on the phone in 13 languages. The speech model arrives through Google Play once; after that it works without the internet.</p>
+        <h3>Can it extract text from an image or a PDF?</h3>
+        <p>Yes. Text recognition (OCR) reads photos, screenshots and scanned PDFs in Latin script, Cyrillic, Arabic, Chinese, Japanese and Korean. A PDF with its own text is read as it is.</p>
+        <h3>Is there an AI inside TotalProof?</h3>
+        <p>No. TotalProof builds the prompt; the AI you choose answers. You paste the answer back, and the app helps you sort its ideas into Take, No and Maybe.</p>
+        <h3>Is it a prompt generator for pictures?</h3>
+        <p>No. It writes a prompt about your own situation from your own material, so a text AI can answer about it. It does not write prompts for image generators.</p>
+        <h3>Can I make a PDF from photos and notes?</h3>
+        <p>Yes. The PDF archive is for a person: a cover with contents, facts, people, photos, video frames and notes.</p>
+        <h3>Is my data private?</h3>
+        <p>The app has no internet permission and asks for no account. Texts, people and facts are kept in an encrypted database on the phone; files stay in the app&#x27;s private folder.</p>
+        <h3>What does it cost?</h3>
+        <p>Free: 3 topics with every feature. A yearly subscription removes the limit on the number of topics.</p>
+      </div>
 
       <div class="row">
         <a class="btn" data-i18n="play" href="https://play.google.com/store/apps/details?id=com.eclecticartlines.totalproof">Google Play</a>
