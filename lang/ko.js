@@ -58,6 +58,7 @@ window.LANG.ko = {
     "elsewhere": "다른 곳",
     "footNote": "각 앱은 자기 페이지에서 자신의 개인정보 처리방침으로 연결됩니다.",
     "privacy": "개인정보 처리방침",
+    "facts": "정보와 답변 (영어)",
     "allApps": "← 모든 앱"
   },
   "apps": {

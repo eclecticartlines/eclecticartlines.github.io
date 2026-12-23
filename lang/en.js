@@ -58,6 +58,7 @@ window.LANG.en = {
     "elsewhere": "Elsewhere",
     "footNote": "Each app links to its own privacy policy from its page.",
     "privacy": "Privacy policy",
+    "facts": "Facts and answers (in English)",
     "allApps": "← All apps"
   },
   "apps": {

@@ -58,6 +58,7 @@ window.LANG.it = {
     "elsewhere": "Altrove",
     "footNote": "Ogni app rimanda dalla sua pagina alla propria informativa sulla privacy.",
     "privacy": "Informativa sulla privacy",
+    "facts": "Dati e risposte (in inglese)",
     "allApps": "← Tutte le app"
   },
   "apps": {

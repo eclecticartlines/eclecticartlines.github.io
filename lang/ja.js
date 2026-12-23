@@ -58,6 +58,7 @@ window.LANG.ja = {
     "elsewhere": "ほかの場所",
     "footNote": "各アプリは、そのページから自らのプライバシーポリシーにリンクしています。",
     "privacy": "プライバシーポリシー",
+    "facts": "詳細とQ&A(英語)",
     "allApps": "← すべてのアプリ"
   },
   "apps": {

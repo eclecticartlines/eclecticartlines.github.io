@@ -58,6 +58,7 @@ window.LANG.fr = {
     "elsewhere": "Ailleurs",
     "footNote": "Chaque application renvoie depuis sa page à sa propre politique de confidentialité.",
     "privacy": "Politique de confidentialité",
+    "facts": "Faits et réponses (en anglais)",
     "allApps": "← Toutes les applications"
   },
   "apps": {

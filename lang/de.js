@@ -58,6 +58,7 @@ window.LANG.de = {
     "elsewhere": "Anderswo",
     "footNote": "Jede App verlinkt von ihrer Seite auf ihre eigene Datenschutzerklärung.",
     "privacy": "Datenschutzerklärung",
+    "facts": "Fakten und Antworten (auf Englisch)",
     "allApps": "← Alle Apps"
   },
   "apps": {

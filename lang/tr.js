@@ -58,6 +58,7 @@ window.LANG.tr = {
     "elsewhere": "Başka yerlerde",
     "footNote": "Her uygulama kendi sayfasından kendi gizlilik politikasına bağlantı verir.",
     "privacy": "Gizlilik politikası",
+    "facts": "Bilgiler ve cevaplar (İngilizce)",
     "allApps": "← Tüm uygulamalar"
   },
   "apps": {
