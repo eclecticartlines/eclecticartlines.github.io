@@ -13,6 +13,7 @@ window.LANG.en = {
     "familyLede": "Apps I built together with outside clients.",
     "language": "Language",
     "kinds": {
+      "finance": "Finance",
       "tools": "Tools",
       "design": "Art & Design",
       "utility": "Utility",
@@ -62,6 +63,7 @@ window.LANG.en = {
     "allApps": "← All apps"
   },
   "apps": {
+    "bankcalc": "Work out a loan payment, deposit interest and the real APR, the way your bank counts it, with a full payment schedule and every step explained.",
     "shutthebox": "Roll the dice, shut the tiles, keep the lowest score. A classic dice game with friends online, on one phone, or against a puppy, a kitten and one very clever fox.",
     "woodwork": "Design a closet, a cabinet or a whole kitchen in 3D and get every part with its size, a cutting plan for the sheets and a list of what to buy. Then build it step by step.",
     "levelruler": "Check whether a picture or a shelf is level, measure ring size, angles and lengths with your phone. The level, ruler and protractor look like real tools: wood, leather, brass and glass.",

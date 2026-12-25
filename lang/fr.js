@@ -13,6 +13,7 @@ window.LANG.fr = {
     "familyLede": "Des applications que j’ai construites avec des clients extérieurs.",
     "language": "Langue",
     "kinds": {
+      "finance": "Finance",
       "tools": "Outils",
       "design": "Art et design",
       "utility": "Utilitaires",
@@ -62,6 +63,7 @@ window.LANG.fr = {
     "allApps": "← Toutes les applications"
   },
   "apps": {
+    "bankcalc": "Calculer la mensualité d'un prêt, les intérêts d'une épargne et le vrai TAEG comme votre banque : avec le tableau d'amortissement et chaque étape expliquée.",
     "shutthebox": "Lancer les dés, fermer les clapets et garder le plus petit score. Un jeu de dés classique : en ligne entre amis, à deux sur le même téléphone ou contre un chiot, un chaton et un renardeau très malin.",
     "woodwork": "Concevez une armoire, un meuble ou toute une cuisine en 3D : chaque pièce avec sa cote, un plan de découpe des panneaux et la liste d’achats. Puis montez-le pas à pas.",
     "levelruler": "Vérifier qu’un cadre ou une étagère est droit, mesurer sa taille de bague, des angles et des longueurs avec le téléphone. Le niveau, la règle et le rapporteur ressemblent à de vrais outils : bois, cuir, laiton et verre.",

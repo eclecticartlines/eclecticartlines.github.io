@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loan Calculator, Savings, APR: loan calculator, savings calculator and the real APR — Eclectic Art Lines</title>
+  <meta name="description" content="Loan payments, deposit interest and the real APR, with a full payment schedule. Counted the way your bank counts it, every step explained." />
+  <meta property="og:image" content="https://eclecticartlines.github.io/banners/bankcalc.webp" />
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../page.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Loan Calculator, Savings, APR", "alternateName": ["Calcolo mutuo, conto deposito", "Kredi Hesaplama, Mevduat Faiz", "Kreditrechner, Zinsrechner", "Simulador hipoteca, préstamos", "Simulateur crédit, épargne", "Кредитный калькулятор, вклады", "מחשבון משכנתא, ריבית דריבית", "حاسبة القروض البنكية، التمويل", "ローン計算機、住宅ローン、複利計算", "대출계산기, 복리 계산기, 금융계산기", "Loan and Savings", "Kredi ve Mevduat"], "operatingSystem": "Android", "applicationCategory": "FinanceApplication", "description": "Loan payments, deposit interest and the real APR, with a full payment schedule", "url": "https://eclecticartlines.github.io/apps/loan-calculator.html", "image": "https://eclecticartlines.github.io/banners/bankcalc.webp", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["en", "ru", "tr", "de", "fr", "es", "pt", "it", "nl", "pl", "cs", "sv", "da", "nb", "fi", "he", "ar", "ja", "ko", "zh-Hans", "zh-Hant"], "featureList": ["Loan calculator: payment, term, amount or interest rate", "Real APR with fees and insurance", "Amortization schedule with dates, saved as a PDF", "Extra payments and early payoff", "Savings and deposit calculator with compound interest, tax and inflation", "Compare loans and deposits from different banks", "Bank rules: days in a year, interest by month or by days, rounding, flat rate, Rule of 78", "Every step of the calculation explained"], "author": {"@type": "Organization", "name": "Eclectic Art Lines", "url": "https://eclecticartlines.github.io/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I work out a monthly loan payment?", "acceptedAnswer": {"@type": "Answer", "text": "Type the loan amount, the interest rate and the term. The app finds the payment and shows the whole payment schedule with dates, interest, principal and balance. Fill in any three of payment, term, amount and rate, and it finds the fourth."}}, {"@type": "Question", "name": "Why is the APR higher than the bank's rate?", "acceptedAnswer": {"@type": "Answer", "text": "The APR counts everything you pay: the interest, the fees and the insurance, and when you pay them. An origination fee taken out at once means you get less money in hand but repay the full amount, so the real rate is higher. \"How it was counted\" shows every step."}}, {"@type": "Question", "name": "Does it work as a mortgage calculator?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Any loan works: a mortgage, a car loan or a personal loan, with equal or decreasing payments, paid monthly, every two weeks or weekly."}}, {"@type": "Question", "name": "How much do extra payments save?", "acceptedAnswer": {"@type": "Answer", "text": "Add an extra payment every month or a one-off one. The app shows both choices side by side: a shorter term or a smaller payment, and how much interest each saves."}}, {"@type": "Question", "name": "What is a flat interest rate?", "acceptedAnswer": {"@type": "Answer", "text": "A flat rate is charged on the whole loan for the whole term, even as the debt goes down. It is common in Hong Kong and the Gulf. The app shows the real rate behind it, which is nearly twice as high, and counts early repayment by the Rule of 78 where banks use it."}}, {"@type": "Question", "name": "Can it calculate deposit and savings interest?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A term deposit, fixed deposit or CD, with interest paid monthly, quarterly or at the end, with or without compounding, with deposits, withdrawals, tax on interest and inflation."}}, {"@type": "Question", "name": "Do I need an account or the internet?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no account and no sign-up, the calculations work offline and are kept only on the phone. Saved calculations are encrypted, and a PIN code or fingerprint can lock the app."}}, {"@type": "Question", "name": "Is it a bank?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is a calculator: it gives no loans and asks for no personal data. The results are an estimate; the bank's contract decides."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "The app is free with ads. One purchase turns the ads off for good. Saving a new calculation and making a PDF come with a short ad, or with no ad after the purchase."}}, {"@type": "Question", "name": "Is it on Google Play?", "acceptedAnswer": {"@type": "Answer", "text": "It is in closed testing on Google Play; the public release follows. The app speaks 21 languages."}}]}</script>
+</head>
+<body data-app="bankcalc">
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="mark" href="../index.html">Eclectic Art Lines</a>
+      <a href="../index.html" data-i18n="allApps">← All apps</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <div class="app-mark">
+            <span class="app-logo"><img src="../icons/bankcalc.png" alt="" width="34" height="34" /></span>
+            <span class="app-meta">Finance · In testing</span>
+          </div>
+      <h2>Loan Calculator, Savings, APR</h2>
+      <p class="lede" data-lede>Work out a loan payment, deposit interest and the real APR, the way your bank counts it, with a full payment schedule and every step explained.</p>
+
+      <div id="desc" class="desc">
+        <p>A loan calculator and a savings calculator in one app: work out the monthly payment, the interest on a deposit and the real APR, counted the way your bank counts it. See the whole payment schedule with dates, what paying off early saves you, and which bank offer really costs less.</p>
+        <h3>Loan calculator</h3>
+        <ul class="feats"><li>Fill in three of four: payment, term, loan amount or interest rate. The app finds the fourth.</li><li>Equal or decreasing payments; monthly, every two weeks or weekly.</li><li>Fees, insurance and any other charges, so the APR shows what the loan really costs.</li><li>A mortgage calculator, car loan calculator and personal loan calculator at once: any loan works.</li><li>Flat interest rate loans, common in Hong Kong and the Gulf: the real rate behind the flat rate, and the Rule of 78.</li></ul>
+        <h3>Loan payoff calculator</h3>
+        <ul class="feats"><li>Extra payments every month or one-off ones: a shorter term or a smaller payment, both shown side by side.</li><li>Already have a loan? See what you have paid, what is left and how much it takes to pay it off today.</li><li>Check the bank's offer: type the payment the bank named and see whether a hidden fee is inside it.</li></ul>
+        <h3>Savings and deposit calculator</h3>
+        <ul class="feats"><li>Term deposit, fixed deposit or CD: interest monthly, quarterly or at the end, with or without compounding.</li><li>Deposits and withdrawals, tax on interest and inflation: what your money will be worth in today's prices.</li><li>A warning when the deposit grows past the deposit insurance limit.</li><li>Keep your deposit or move it to a better rate? The break-even rate says it in one number.</li><li>A foreign currency deposit against one in your own currency: the break-even exchange rate.</li></ul>
+        <h3>Compare loans and deposits</h3>
+        <p>Put bank offers side by side. The best value in each line is highlighted, and one sentence sums it up: which offer is cheaper and by how much, even when its rate is higher.</p>
+        <h3>How your bank counts</h3>
+        <p>Banks around the world count differently, so every difference is a setting: days in a year, interest by month or by days, payment day, payments that fall on a weekend, rounding, a grace period, early repayment fees. The defaults follow most banks in your country. Set it up once for your bank and save it as a template.</p>
+        <h3>Every number explained</h3>
+        <p>"How it was counted" goes step by step from the bank's rate to the last payment: the monthly rate, the payment formula, the first month, the real APR and why it is higher than the bank's rate.</p>
+        <h3>Amortization schedule and PDF</h3>
+        <p>Every payment with its date, interest, principal and balance, plus a chart by year. Save the schedule as a PDF and share it.</p>
+        <h3>Private by design</h3>
+        <ul class="feats"><li>No account and no sign-up. Calculations are kept only on your phone.</li><li>Saved calculations are encrypted; a PIN code or fingerprint can lock the app.</li><li>The calculations work without internet.</li><li>21 languages and any currency.</li></ul>
+        <p>This is a calculator, not a bank: we do not give loans and do not ask for your data. Results are an estimate; your bank's contract decides.</p>
+        <p>Ads keep the app free and help make it better. If you'd really rather not see them, you can turn them off for good with one small purchase. Saving a new calculation and making a PDF also come with a short ad, or with no ad after the purchase.</p>
+        <p>Work out your loan before you sign — and see what the bank did not say.</p>
+      </div>
+
+      <div class="desc faq" lang="en">
+        <h3>Questions and answers</h3>
+        <h3>How do I work out a monthly loan payment?</h3>
+        <p>Type the loan amount, the interest rate and the term. The app finds the payment and shows the whole payment schedule with dates, interest, principal and balance. Fill in any three of payment, term, amount and rate, and it finds the fourth.</p>
+        <h3>Why is the APR higher than the bank's rate?</h3>
+        <p>The APR counts everything you pay: the interest, the fees and the insurance, and when you pay them. An origination fee taken out at once means you get less money in hand but repay the full amount, so the real rate is higher. "How it was counted" shows every step.</p>
+        <h3>Does it work as a mortgage calculator?</h3>
+        <p>Yes. Any loan works: a mortgage, a car loan or a personal loan, with equal or decreasing payments, paid monthly, every two weeks or weekly.</p>
+        <h3>How much do extra payments save?</h3>
+        <p>Add an extra payment every month or a one-off one. The app shows both choices side by side: a shorter term or a smaller payment, and how much interest each saves.</p>
+        <h3>What is a flat interest rate?</h3>
+        <p>A flat rate is charged on the whole loan for the whole term, even as the debt goes down. It is common in Hong Kong and the Gulf. The app shows the real rate behind it, which is nearly twice as high, and counts early repayment by the Rule of 78 where banks use it.</p>
+        <h3>Can it calculate deposit and savings interest?</h3>
+        <p>Yes. A term deposit, fixed deposit or CD, with interest paid monthly, quarterly or at the end, with or without compounding, with deposits, withdrawals, tax on interest and inflation.</p>
+        <h3>Do I need an account or the internet?</h3>
+        <p>No. There is no account and no sign-up, the calculations work offline and are kept only on the phone. Saved calculations are encrypted, and a PIN code or fingerprint can lock the app.</p>
+        <h3>Is it a bank?</h3>
+        <p>No. It is a calculator: it gives no loans and asks for no personal data. The results are an estimate; the bank's contract decides.</p>
+        <h3>What does it cost?</h3>
+        <p>The app is free with ads. One purchase turns the ads off for good. Saving a new calculation and making a PDF come with a short ad, or with no ad after the purchase.</p>
+        <h3>Is it on Google Play?</h3>
+        <p>It is in closed testing on Google Play; the public release follows. The app speaks 21 languages.</p>
+      </div>
+
+      <div class="row">
+        <a class="btn ghost" href="../privacy/bankcalc.html" data-i18n="privacy">Privacy policy</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <h4>Eclectic Art Lines</h4>
+          <p class="foot-tag">Ideas are cheap. Shipping is everything.</p>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="../support.html">Support</a></li>
+            <li><a href="../destek.html">Türkçe destek</a></li>
+            <li><a href="mailto:eclecticartlines@gmail.com">eclecticartlines@gmail.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Elsewhere</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/eclecticartlines/">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@eclectic.art.lines">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="foot-note">Each app links to its own privacy policy from its page. © 2026 Eclectic Art Lines</p>
+    </div>
+  </footer>
+
+</body>
+</html>

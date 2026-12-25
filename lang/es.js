@@ -13,6 +13,7 @@ window.LANG.es = {
     "familyLede": "Aplicaciones que he creado junto con clientes externos.",
     "language": "Idioma",
     "kinds": {
+      "finance": "Finanzas",
       "tools": "Herramientas",
       "design": "Arte y diseño",
       "utility": "Utilidades",
@@ -62,6 +63,7 @@ window.LANG.es = {
     "allApps": "← Todas las aplicaciones"
   },
   "apps": {
+    "bankcalc": "Calcular la cuota de un préstamo, los intereses del ahorro y la TAE real como su banco: con el cuadro de amortización y cada paso explicado.",
     "shutthebox": "Tirar los dados, cerrar las fichas y quedarse con la puntuación más baja. Un juego de dados clásico: con amigos online, entre dos en un mismo celular o contra un perrito, un gatito y un zorrito muy astuto.",
     "woodwork": "Diseña un clóset, un mueble o toda una cocina en 3D y obtén cada pieza con su medida, el plan de corte de los tableros y la lista de compras. Luego ármalo paso a paso.",
     "levelruler": "Comprobar si un cuadro o un estante está recto, medir la talla de anillo, ángulos y longitudes con el teléfono. El nivel, la regla y el transportador parecen herramientas de verdad: madera, cuero, latón y cristal.",

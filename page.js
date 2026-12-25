@@ -2,6 +2,9 @@
 (function () {
   var CODES = ['en', 'ru', 'de', 'fr', 'es', 'it', 'tr', 'ko', 'ja', 'ar', 'he'];
   var RTL = { ar: true, he: true };
+  // «PDF», «APR» in a heading of capitals keep their capitals, also glued
+  // to Japanese or Arabic letters («返済予定表とPDF»).
+  var ABBR = /(?<![A-Za-z])(pdf|apr|apy|hex|qr|taeg|tae|rrso|rpsn|cd)(?![A-Za-z])/gi;
 
   function choose() {
     var asked = new URLSearchParams(location.search).get('lang');
@@ -41,7 +44,7 @@
       }
       lines.forEach(function (l, i) {
         var t = l.trim();
-        var bullet = /^[•\-–—*✓✔▸►]\s*/.test(t);
+        var bullet = /^[•・\-–—*✓✔▸►]\s*/.test(t);
         // «1. Откройте файл» — шаг: пункт списка, номер остаётся в тексте.
         var step = /^\d+[.)]\s+/.test(t);
         // Заголовок: строка ЗАГЛАВНЫМИ или первая короткая строка блока
@@ -56,7 +59,7 @@
         } else if (bullet) {
           flush();
           if (!list) { list = el('ul'); list.className = 'feats'; box.appendChild(list); }
-          list.appendChild(el('li', t.replace(/^[•\-–—*✓✔▸►]\s*/, '')));
+          list.appendChild(el('li', t.replace(/^[•・\-–—*✓✔▸►]\s*/, '')));
         } else if (head) {
           flush(); list = null;
           var caps = t === t.toUpperCase();
@@ -66,7 +69,7 @@
           var low = (t.charAt(0) + t.slice(1).toLocaleLowerCase(box.lang)).split(' ').map(function (w, i) {
             var orig = t.split(' ')[i];
             return /\d/.test(orig) ? orig : w;
-          }).join(' ');
+          }).join(' ').replace(ABBR, function (m) { return m.toUpperCase(); });
           box.appendChild(el('h3', caps ? low : t));
         } else {
           list = null;

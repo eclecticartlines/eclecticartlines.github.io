@@ -13,6 +13,7 @@ window.LANG.it = {
     "familyLede": "App che ho costruito insieme a clienti esterni.",
     "language": "Lingua",
     "kinds": {
+      "finance": "Finanza",
       "tools": "Strumenti",
       "design": "Arte e design",
       "utility": "Utilità",
@@ -62,6 +63,7 @@ window.LANG.it = {
     "allApps": "← Tutte le app"
   },
   "apps": {
+    "bankcalc": "Calcolo rata del mutuo e del prestito, interessi del conto deposito e TAEG reale, come la tua banca: con il piano di ammortamento e ogni passaggio spiegato.",
     "shutthebox": "Lanciare i dadi, chiudere le tessere e restare con il punteggio più basso. Un gioco di dadi classico: online con gli amici, in due sullo stesso telefono o contro un cagnolino, un gattino e una volpetta molto furba.",
     "woodwork": "Progetta un armadio, un mobile o un’intera cucina in 3D: ogni pezzo con la sua misura, lo schema di taglio dei pannelli e la lista della spesa. Poi montalo passo per passo.",
     "levelruler": "Controllare se un quadro o una mensola è in bolla, misurare anello, angoli e lunghezze con il telefono. Livella, righello e goniometro sembrano veri strumenti: legno, pelle, ottone e vetro.",

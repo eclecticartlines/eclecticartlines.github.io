@@ -13,6 +13,7 @@ window.LANG.de = {
     "familyLede": "Apps, die ich gemeinsam mit externen Kunden gebaut habe.",
     "language": "Sprache",
     "kinds": {
+      "finance": "Finanzen",
       "tools": "Werkzeuge",
       "design": "Kunst & Design",
       "utility": "Dienstprogramme",
@@ -62,6 +63,7 @@ window.LANG.de = {
     "allApps": "← Alle Apps"
   },
   "apps": {
+    "bankcalc": "Kreditrate, Zinsen für Festgeld und den echten Effektivzins berechnen, so wie Ihre Bank rechnet: mit Tilgungsplan und jedem Schritt erklärt.",
     "shutthebox": "Würfeln, Klappen schließen und am Ende die wenigsten Punkte haben. Ein klassisches Würfelspiel: online mit Freunden, zu zweit auf einem Handy oder gegen einen Welpen, ein Kätzchen und ein sehr schlaues Füchslein.",
     "woodwork": "Schrank, Kommode oder eine ganze Küche in 3D planen: jedes Teil mit Maß, ein Zuschnittplan für die Platten und eine Einkaufsliste. Dann Schritt für Schritt bauen.",
     "levelruler": "Prüfen, ob ein Bild oder Regal gerade ist, Ringgröße, Winkel und Längen mit dem Handy messen. Wasserwaage, Lineal und Winkelmesser sehen aus wie echte Werkzeuge: Holz, Leder, Messing und Glas.",

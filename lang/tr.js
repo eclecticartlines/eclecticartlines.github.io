@@ -13,6 +13,7 @@ window.LANG.tr = {
     "familyLede": "Dış müşterilerle birlikte geliştirdiğim uygulamalar.",
     "language": "Dil",
     "kinds": {
+      "finance": "Finans",
       "tools": "Araçlar",
       "design": "Sanat ve Tasarım",
       "utility": "Yardımcı Programlar",
@@ -62,6 +63,7 @@ window.LANG.tr = {
     "allApps": "← Tüm uygulamalar"
   },
   "apps": {
+    "bankcalc": "Kredi taksiti, mevduat faizi ve gerçek faiz oranı hesaplama, bankanızın hesapladığı gibi: ödeme planı ve her adımın açıklamasıyla.",
     "shutthebox": "Zar atma, taşları kapatma ve en düşük puanla kalma. Klasik bir zar oyunu: arkadaşlarla online, aynı telefondan iki kişilik ya da Dost, Bilge ve çok kurnaz İlker’e karşı.",
     "woodwork": "Dolabı, komodini ya da bütün bir mutfağı 3D tasarla: her parça ölçüsüyle, levha kesim planı ve alınacaklar listesi. Sonra adım adım kendin yap.",
     "levelruler": "Tablonun ya da rafın düz olup olmadığını kontrol etme, telefonla yüzük ölçüsü alma, açı ve uzunluk ölçme. Su terazisi, cetvel ve iletki gerçek alet gibi görünür: ahşap, deri, pirinç ve cam.",
