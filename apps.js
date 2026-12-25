@@ -3,8 +3,8 @@
 window.APPS = [
   { id: 'shutthebox', status: 'testing', kind: 'casual', page: 'apps/shut-the-box.html',
     name: 'Shut the Box: Dice Game Online' },
-  { id: 'woodwork', status: 'testing', kind: 'tools', page: 'apps/build-furniture.html',
-    name: 'Build Furniture: Cut List, 3D' },
+  { id: 'woodwork', status: 'play', kind: 'tools', page: 'apps/build-furniture.html',
+    name: 'Build Furniture: Cut List, 3D', play: 'com.eclecticartlines.woodwork' },
   { id: 'totalproof', status: 'play', kind: 'utility', page: 'apps/totalproof.html',
     name: 'TotalProof: AI Prompt Builder', play: 'com.eclecticartlines.totalproof' },
   { id: 'levelruler', status: 'play', kind: 'tools', page: 'apps/bubble-level.html',
