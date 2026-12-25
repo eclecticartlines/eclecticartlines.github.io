@@ -89,7 +89,11 @@
           n.textContent = ui(n.getAttribute('data-i18n'));
         });
         var lede = document.querySelector('.lede[data-lede]');
-        if (lede && L.apps && L.apps[id] && !lede.hasAttribute('data-keep')) lede.textContent = L.apps[id];
+        if (lede && L.apps && L.apps[id] && !lede.hasAttribute('data-keep')) {
+          lede.textContent = L.apps[id];
+          lede.lang = code;
+          lede.dir = RTL[code] ? 'rtl' : 'ltr';
+        }
         script('../desc/' + id + '.js', function () {
           var D = window.DESC || {};
           var text = D[code] || D.en;

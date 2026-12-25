@@ -76,7 +76,7 @@ window.LANG.it = {
     "masallar": "412 fiabe e 55 ore di narrazione in quindici raccolte: Keloğlan e Nasreddin Hoca, il mondo turco e la Via della Seta, Grimm, Andersen, Esopo.",
     "cozyclean": "Ogni livello nasconde qualcosa sotto lo sporco: un tappeto d’epoca, una padella di rame, una vetrata. Scorra e guardi apparire strato dopo strato.",
     "coloring": "166 pagine ricche di dettagli in 8 raccolte: animali, fiori, mandala. Colora con un tocco, lascia i dettagli più piccoli alla colorazione smart e trasforma il disegno finito in una cartolina.",
-    "puzzle": "Trasformi qualsiasi foto della galleria in un puzzle, o smonti una delle 340+ immagini originali, circa sessanta delle quali sono miei dipinti.",
+    "puzzle": "Puzzle di gatti, puzzle di quadri e puzzle con le sue foto: più di 380 immagini, circa sessanta delle quali sono miei dipinti.",
     "spacenote": "Note private con impronta digitale e password: liste e note vocali.",
     "spacehabit": "Un tracker delle abitudini e un pianificatore di obiettivi: una sfida di 100 giorni con serie, promemoria, calendario e widget.",
     "geometry": "Geometria 3D da una foto: sezioni, rette sghembe, il cubo e la piramide."

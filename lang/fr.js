@@ -76,7 +76,7 @@ window.LANG.fr = {
     "masallar": "412 contes et 55 heures de narration en quinze recueils : Keloğlan et Nasreddin Hoca, le monde turcique et la Route de la soie, Grimm, Andersen, Ésope.",
     "cozyclean": "Chaque niveau cache quelque chose sous la saleté : un tapis ancien, une casserole en cuivre, un vitrail. Glissez, et regardez-le apparaître couche par couche.",
     "coloring": "166 pages riches en détails dans 8 collections : animaux, fleurs, mandalas. Coloriez d’un geste, laissez le coloriage intelligent remplir les moindres détails, puis faites une carte postale de votre dessin.",
-    "puzzle": "Transformez n’importe quelle photo de votre galerie en puzzle, ou défaites l’une de 340+ images originales, dont une soixantaine sont mes propres peintures.",
+    "puzzle": "Des puzzles de chats, des puzzles de tableaux et des puzzles avec vos photos : plus de 380 images, dont une soixantaine sont mes propres peintures.",
     "spacenote": "Des notes privées protégées par empreinte digitale et mot de passe : listes et notes vocales.",
     "spacehabit": "Un suivi d’habitudes et un planificateur d’objectifs : un défi de 100 jours avec séries, rappels, calendrier et widget.",
     "geometry": "Géométrie 3D à partir d’une photo : sections, droites non coplanaires, le cube et la pyramide."

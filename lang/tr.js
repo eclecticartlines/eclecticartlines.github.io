@@ -76,7 +76,7 @@ window.LANG.tr = {
     "masallar": "15 koleksiyonda 412 masal ve 55 saat seslendirme: Keloğlan ve Nasreddin Hoca, Türk dünyası ve İpek Yolu, Grimm, Andersen, Ezop.",
     "cozyclean": "Her seviye kirin altında bir şey saklar: eski bir halı, bakır bir tencere, vitraylı bir pencere. Kaydırın, kat kat ortaya çıksın.",
     "coloring": "8 koleksiyonda 166 detaylı resim: hayvanlar, çiçekler, mandalalar. Dokunarak boya, küçük ayrıntıları akıllı boyamaya bırak, biten resmi kartpostala dönüştür.",
-    "puzzle": "Galerinizdeki herhangi bir fotoğrafı yapboza çevirin ya da 340+ özgün resimden birini çözün; bunların altmış kadarı kendi resimlerim.",
+    "puzzle": "Kedili yapbozlar, tablo yapbozları ve kendi fotoğraflarınızdan yapbozlar: 380'den fazla resim, altmış kadarı kendi tablolarım.",
     "spacenote": "Parmak izi ve şifre kilidiyle özel notlar: listeler ve sesli notlar.",
     "spacehabit": "Bir alışkanlık takipçisi ve hedef planlayıcısı: seriler, hatırlatıcılar, takvim ve widget ile 100 günlük bir mücadele.",
     "geometry": "Bir fotoğraftan 3B geometri: kesitler, aykırı doğrular, küp ve piramit."

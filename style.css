@@ -111,6 +111,8 @@ p:last-child { margin-bottom: 0; }
   color: var(--ink-soft); max-width: none;
   margin-bottom: 0; text-wrap: balance;
 }
+/* Справа налево: правый край общий с описанием под ним. */
+.lede[dir=rtl] { max-width: 44rem; }
 
 /* ── HERO ── */
 .hero { background: var(--blue-deep); line-height: 0; }
@@ -267,12 +269,12 @@ footer a:hover { color: var(--cream); }
 
 .feats { list-style: none; max-width: var(--measure); margin-top: var(--u); }
 .feats li {
-  position: relative; padding: 0 0 var(--u-h) 1.1rem;
+  position: relative; padding: 0 0 var(--u-h); padding-inline-start: 1.1rem;
   font-size: 1.125rem; line-height: 1.75rem;
   color: var(--blue-ink);
 }
 .feats li::before {
-  content: ''; position: absolute; left: 0; top: 0.82em;
+  content: ''; position: absolute; inset-inline-start: 0; top: 0.82em;
   width: 0.45rem; height: 1px; background: var(--blue); opacity: 0.55;
 }
 

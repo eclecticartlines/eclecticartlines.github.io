@@ -76,7 +76,7 @@ window.LANG.de = {
     "masallar": "412 Märchen und 55 Stunden Erzählung in fünfzehn Sammlungen: Keloğlan und Nasreddin Hoca, die turkische Welt und die Seidenstraße, Grimm, Andersen, Aesop.",
     "cozyclean": "Jede Ebene verbirgt etwas unter dem Schmutz: einen alten Teppich, eine Kupferpfanne, ein Buntglasfenster. Wischen Sie, und es erscheint Schicht für Schicht.",
     "coloring": "166 detailreiche Seiten in 8 Sammlungen: Tiere, Blumen, Mandalas. Mit einem Tippen ausmalen, winzige Details dem smarten Ausmalen überlassen und das fertige Bild als Postkarte verschicken.",
-    "puzzle": "Machen Sie aus jedem Foto aus Ihrer Galerie ein Puzzle oder zerlegen Sie eines von 340+ eigenen Bildern, etwa sechzig davon meine eigenen Gemälde.",
+    "puzzle": "Katzenpuzzles, Kunstpuzzles und Puzzles aus Ihren eigenen Fotos: über 380 Bilder, etwa sechzig davon meine eigenen Gemälde.",
     "spacenote": "Private Notizen mit Fingerabdruck- und Passwortsperre: Listen und Sprachnotizen.",
     "spacehabit": "Ein Gewohnheitstracker und Zielplaner: eine 100-Tage-Challenge mit Serien, Erinnerungen, Kalender und Widget.",
     "geometry": "3D-Geometrie aus einem Foto: Schnitte, windschiefe Geraden, der Würfel und die Pyramide."
