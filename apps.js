@@ -28,7 +28,7 @@ window.APPS = [
   { id: 'reader', status: 'play', kind: 'reader', page: 'apps/photo-voice.html',
     name: 'Scan Book or PDF to Audiobook', play: 'com.eclecticartlines.reader' },
   { id: 'masallar', status: 'play', kind: 'stories', page: 'apps/masallar.html',
-    name: '412 Sesli Masal İnternetsiz', play: 'com.eclecticartlines.turkmasallari' },
+    name: 'Sesli Masal Dinle İnternetsiz', play: 'com.eclecticartlines.turkmasallari' },
   { id: 'cozyclean', status: 'play', kind: 'casual', page: 'apps/cozy-clean.html',
     name: 'Cozy Clean: ASMR Cleaning Game', play: 'com.tanyadoncova.cleanreveal' },
   { id: 'coloring', status: 'play', kind: 'coloring', page: 'apps/smart-coloring.html',
