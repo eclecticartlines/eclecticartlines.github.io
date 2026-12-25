@@ -63,6 +63,7 @@ window.LANG.de = {
     "allApps": "← Alle Apps"
   },
   "apps": {
+    "otherhand": "Mit der linken Hand schreiben üben: Handschrift und Feinmotorik der Finger.",
     "bankcalc": "Kreditrate, Zinsen für Festgeld und den echten Effektivzins berechnen, so wie Ihre Bank rechnet: mit Tilgungsplan und jedem Schritt erklärt.",
     "shutthebox": "Würfeln, Klappen schließen und am Ende die wenigsten Punkte haben. Ein klassisches Würfelspiel: online mit Freunden, zu zweit auf einem Handy oder gegen einen Welpen, ein Kätzchen und ein sehr schlaues Füchslein.",
     "woodwork": "Schrank, Kommode oder eine ganze Küche in 3D planen: jedes Teil mit Maß, ein Zuschnittplan für die Platten und eine Einkaufsliste. Dann Schritt für Schritt bauen.",

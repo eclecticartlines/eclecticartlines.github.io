@@ -63,6 +63,7 @@ window.LANG.fr = {
     "allApps": "← Toutes les applications"
   },
   "apps": {
+    "otherhand": "Écrire de la main gauche : motricité fine des doigts et écriture au cahier.",
     "bankcalc": "Calculer la mensualité d'un prêt, les intérêts d'une épargne et le vrai TAEG comme votre banque : avec le tableau d'amortissement et chaque étape expliquée.",
     "shutthebox": "Lancer les dés, fermer les clapets et garder le plus petit score. Un jeu de dés classique : en ligne entre amis, à deux sur le même téléphone ou contre un chiot, un chaton et un renardeau très malin.",
     "woodwork": "Concevez une armoire, un meuble ou toute une cuisine en 3D : chaque pièce avec sa cote, un plan de découpe des panneaux et la liste d’achats. Puis montez-le pas à pas.",

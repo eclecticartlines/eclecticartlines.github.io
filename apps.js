@@ -3,6 +3,8 @@
 window.APPS = [
   { id: 'bankcalc', status: 'testing', kind: 'finance', page: 'apps/loan-calculator.html',
     name: 'Loan Calculator, Savings, APR' },
+  { id: 'otherhand', status: 'testing', kind: 'education', page: 'apps/left-hand-writing.html',
+    name: 'Left Hand Writing Practice' },
   { id: 'shutthebox', status: 'testing', kind: 'casual', page: 'apps/shut-the-box.html',
     name: 'Shut the Box: Dice Game Online' },
   { id: 'woodwork', status: 'play', kind: 'tools', page: 'apps/build-furniture.html',

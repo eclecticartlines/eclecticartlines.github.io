@@ -63,6 +63,7 @@ window.LANG.en = {
     "allApps": "← All apps"
   },
   "apps": {
+    "otherhand": "Learn how to write with your left hand: short daily lessons with finger exercises, traced on the screen and then written in an ordinary notebook.",
     "bankcalc": "Work out a loan payment, deposit interest and the real APR, the way your bank counts it, with a full payment schedule and every step explained.",
     "shutthebox": "Roll the dice, shut the tiles, keep the lowest score. A classic dice game with friends online, on one phone, or against a puppy, a kitten and one very clever fox.",
     "woodwork": "Design a closet, a cabinet or a whole kitchen in 3D and get every part with its size, a cutting plan for the sheets and a list of what to buy. Then build it step by step.",

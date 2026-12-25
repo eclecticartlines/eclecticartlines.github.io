@@ -63,6 +63,7 @@ window.LANG.tr = {
     "allApps": "← Tüm uygulamalar"
   },
   "apps": {
+    "otherhand": "Sol el geliştirme: sol elle yazı yazma, el ve parmak egzersizleri.",
     "bankcalc": "Kredi taksiti, mevduat faizi ve gerçek faiz oranı hesaplama, bankanızın hesapladığı gibi: ödeme planı ve her adımın açıklamasıyla.",
     "shutthebox": "Zar atma, taşları kapatma ve en düşük puanla kalma. Klasik bir zar oyunu: arkadaşlarla online, aynı telefondan iki kişilik ya da Dost, Bilge ve çok kurnaz İlker’e karşı.",
     "woodwork": "Dolabı, komodini ya da bütün bir mutfağı 3D tasarla: her parça ölçüsüyle, levha kesim planı ve alınacaklar listesi. Sonra adım adım kendin yap.",
