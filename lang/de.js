@@ -63,6 +63,7 @@ window.LANG.de = {
     "allApps": "← Alle Apps"
   },
   "apps": {
+    "crossstitch": "Kreuzstich auf dem Handy sticken, mit weichem Garn und Stoff wie echt, aus einem Foto eine Vorlage machen, sie drucken und sticken lernen.",
     "otherhand": "Mit der linken Hand schreiben üben: Handschrift und Feinmotorik der Finger.",
     "bankcalc": "Kreditrate, Zinsen für Festgeld und den echten Effektivzins berechnen, so wie Ihre Bank rechnet: mit Tilgungsplan und jedem Schritt erklärt.",
     "shutthebox": "Würfeln, Klappen schließen und am Ende die wenigsten Punkte haben. Ein klassisches Würfelspiel: online mit Freunden, zu zweit auf einem Handy oder gegen einen Welpen, ein Kätzchen und ein sehr schlaues Füchslein.",

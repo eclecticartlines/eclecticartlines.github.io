@@ -63,6 +63,7 @@ window.LANG.en = {
     "allApps": "← All apps"
   },
   "apps": {
+    "crossstitch": "Cross stitch on your phone with soft thread and real-looking fabric, turn a photo into a pattern, print the chart and learn to stitch by hand.",
     "otherhand": "Learn how to write with your left hand: short daily lessons with finger exercises, traced on the screen and then written in an ordinary notebook.",
     "bankcalc": "Work out a loan payment, deposit interest and the real APR, the way your bank counts it, with a full payment schedule and every step explained.",
     "shutthebox": "Roll the dice, shut the tiles, keep the lowest score. A classic dice game with friends online, on one phone, or against a puppy, a kitten and one very clever fox.",

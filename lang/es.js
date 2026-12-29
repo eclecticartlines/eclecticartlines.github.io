@@ -63,6 +63,7 @@ window.LANG.es = {
     "allApps": "← Todas las aplicaciones"
   },
   "apps": {
+    "crossstitch": "Bordar en punto de cruz en el móvil, con hilos suaves y tela como de verdad, crear un patrón con una foto, imprimirlo y aprender a bordar.",
     "otherhand": "Escribir con la mano izquierda, mejorar la letra y hacer ejercicios de manos.",
     "bankcalc": "Calcular la cuota de un préstamo, los intereses del ahorro y la TAE real como su banco: con el cuadro de amortización y cada paso explicado.",
     "shutthebox": "Tirar los dados, cerrar las fichas y quedarse con la puntuación más baja. Un juego de dados clásico: con amigos online, entre dos en un mismo celular o contra un perrito, un gatito y un zorrito muy astuto.",

@@ -1,6 +1,8 @@
 // The apps on the main page. Texts by language: lang/<code>.js; English is
 // the fallback for any missing text.
 window.APPS = [
+  { id: 'crossstitch', status: 'testing', kind: 'casual', page: 'apps/cross-stitch.html',
+    name: 'Cross Stitch Pattern Maker' },
   { id: 'bankcalc', status: 'testing', kind: 'finance', page: 'apps/loan-calculator.html',
     name: 'Loan Calculator, Savings, APR' },
   { id: 'otherhand', status: 'testing', kind: 'education', page: 'apps/left-hand-writing.html',
